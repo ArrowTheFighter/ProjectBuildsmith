@@ -44,7 +44,7 @@ MonoBehaviour:
         Description: Collect <style=Item>10 wildflowers</style> <itemamount=wildflower>/10
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 0
         Item_ID: wildflower
         Item_Amount: 10
@@ -54,13 +54,13 @@ MonoBehaviour:
         Description: Talk to Laura
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 0
         flag_id: TalkedToLauraWithFlowers
     - rid: 2582445667305652319
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
-        Description: Collect <style=Item>10 mushrooms</style> <itemamount=mushrooms>/10
+        Description: Collect <style=Item>10 mushrooms</style> <itemamount=mushroom>/10
         StopAtThisObjective: 1
         StayCompleted: 1
         isComplete: 0
