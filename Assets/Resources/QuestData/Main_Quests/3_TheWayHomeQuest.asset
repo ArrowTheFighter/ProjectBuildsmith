@@ -36,9 +36,10 @@ MonoBehaviour:
   - rid: 802173548357746786
   - rid: 802173548357746790
   - rid: 802173548357746791
-  - rid: 802173548357746792
-  - rid: 802173548357746793
-  - rid: 4491993629298524257
+  - rid: 6840397863561461853
+  - rid: 6840397863561461854
+  - rid: 6840397863561461855
+  - rid: 6840397863561461856
   references:
     version: 2
     RefIds:
@@ -48,7 +49,7 @@ MonoBehaviour:
         Description: Craft <style=item>planks</style> <itemamount=plank>/6
         StopAtThisObjective: 0
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 1
         Item_ID: plank
         Item_Amount: 6
@@ -58,7 +59,7 @@ MonoBehaviour:
         Description: Craft <style=item>rope</style> <itemamount=rope>/2
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 1
         Item_ID: rope
         Item_Amount: 2
@@ -86,7 +87,7 @@ MonoBehaviour:
         Description: Talk to <style=Rose>Rose</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 3
         flag_id: ReturnHomeTalkedToRoseAtSkyEngine
     - rid: 802173548357746791
@@ -95,28 +96,10 @@ MonoBehaviour:
         Description: Collect <style=item>wood</style> <itemamount=wood>/5
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 4
         Item_ID: wood
         Item_Amount: 5
-    - rid: 802173548357746792
-      type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
-      data:
-        Description: Repair the mini sky engine
-        StopAtThisObjective: 1
-        StayCompleted: 1
-        isComplete: 0
-        ObjectiveIDCollection: 4
-        flag_id: ReturnHomeMiniSkyEngineRepaired
-    - rid: 802173548357746793
-      type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
-      data:
-        Description: Cross the pallet bridge
-        StopAtThisObjective: 1
-        StayCompleted: 1
-        isComplete: 0
-        ObjectiveIDCollection: 5
-        flag_id: ReturnHomePalletBridgeCrossed
     - rid: 2207732728327045218
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
       data:
@@ -135,7 +118,35 @@ MonoBehaviour:
         isComplete: 0
         ObjectiveIDCollection: 0
         flag_id: ReturnHomeCrossedTreeBridge
-    - rid: 4491993629298524257
+    - rid: 6840397863561461853
+      type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
+      data:
+        Description: Collect <style=coin>coins</style> <itemamount=coin>/25
+        StopAtThisObjective: 1
+        StayCompleted: 1
+        isComplete: 1
+        ObjectiveIDCollection: 4
+        Item_ID: coin
+        Item_Amount: 25
+    - rid: 6840397863561461854
+      type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
+      data:
+        Description: Repair the mini sky engine
+        StopAtThisObjective: 1
+        StayCompleted: 1
+        isComplete: 1
+        ObjectiveIDCollection: 4
+        flag_id: ReturnHomeMiniSkyEngineRepaired
+    - rid: 6840397863561461855
+      type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
+      data:
+        Description: Cross the pallet bridge
+        StopAtThisObjective: 1
+        StayCompleted: 1
+        isComplete: 1
+        ObjectiveIDCollection: 5
+        flag_id: ReturnHomePalletBridgeCrossed
+    - rid: 6840397863561461856
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
       data:
         Description: Talk to <style=Rose>Rose</style>
