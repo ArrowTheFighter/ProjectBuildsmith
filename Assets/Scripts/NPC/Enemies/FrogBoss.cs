@@ -42,6 +42,11 @@ public class FrogBoss : MonoBehaviour,IDamagable
     int platformsQueuedUp;
     [SerializeField] int health = 3;
 
+    [Header("Audio")]
+    [SerializeField] AudioCollection JumpAudioCollection;
+    [SerializeField] AudioCollection AttackAudioCollection;
+    [SerializeField] AudioCollection TakeDamageAudioCollection;
+
     enum jumpingState
     {
         BreakingPlatforms,
@@ -105,6 +110,8 @@ public class FrogBoss : MonoBehaviour,IDamagable
                     currentState = jumpingState.BreakingPlatforms;
 
                     jumpParticle.Play();
+
+                    ScriptRefrenceSingleton.instance.soundFXManager.PlayAllSoundCollection(transform, JumpAudioCollection);
 
                     platformsQueuedUp--;
                     progress = 0;
