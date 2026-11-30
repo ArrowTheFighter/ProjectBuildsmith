@@ -11033,14 +11033,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].id
       value: EnableLauraStandBlueprint
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].id
+      value: LauraEnableFlowerBoxes
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
@@ -11048,11 +11056,23 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 458899358}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1117082974}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
@@ -11060,8 +11080,16 @@ PrefabInstance:
       value: SetActive
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Enable_Objects
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: UnityEngine.GameObject, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: EnableObject, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
@@ -11069,6 +11097,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
+      propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7306702719694348603, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
@@ -31502,84 +31534,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1438149903995147372, guid: 661270129a282a04b9622fb10801549e, type: 3}
   m_PrefabInstance: {fileID: 38805932}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &38831145
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1518304572}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.8712502
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.42816
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.8630404
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.025231881
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 20.679903
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -3.1854918
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: -0.00000035238818
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.00000073512035
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.13065574
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.9914278
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: -15.015
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: -7511558181221131132, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 4dd5ed566cee75545b6c3510cc343a78, type: 2}
-    - target: {fileID: 919132149155446097, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-      propertyPath: m_Name
-      value: weaponrack (2)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
---- !u!4 &38831146 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 39e4e52eca6b6d043b9839b6c0ed7951, type: 3}
-  m_PrefabInstance: {fileID: 38831145}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &38999739
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46705,6 +46659,10 @@ PrefabInstance:
     - target: {fileID: 4686389484512475197, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
       propertyPath: m_Name
       value: CarrotBreakable (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5398995712071764973, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
+      propertyPath: unique_id
+      value: 1126
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -302574,6 +302532,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1115
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -385539,43 +385501,47 @@ PrefabInstance:
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[4]'
       value: 
-      objectReference: {fileID: 38831146}
+      objectReference: {fileID: 1302413512}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[5]'
       value: 
-      objectReference: {fileID: 1302413512}
+      objectReference: {fileID: 918497142}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[6]'
       value: 
-      objectReference: {fileID: 918497142}
+      objectReference: {fileID: 336860755}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[7]'
       value: 
-      objectReference: {fileID: 336860755}
+      objectReference: {fileID: 1927785274}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[8]'
       value: 
-      objectReference: {fileID: 1927785274}
+      objectReference: {fileID: 1334221938}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[9]'
       value: 
-      objectReference: {fileID: 1334221938}
+      objectReference: {fileID: 1277018784}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[10]'
       value: 
-      objectReference: {fileID: 1277018784}
+      objectReference: {fileID: 1273343506}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[11]'
       value: 
-      objectReference: {fileID: 1273343506}
+      objectReference: {fileID: 1758114523}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[12]'
       value: 
-      objectReference: {fileID: 1758114523}
+      objectReference: {fileID: 761651107}
     - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: 'transformsToSpawn.Array.data[13]'
       value: 
-      objectReference: {fileID: 761651107}
+      objectReference: {fileID: 1376141589}
+    - target: {fileID: 3319354235322703955, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
+      propertyPath: 'transformsToSpawn.Array.data[14]'
+      value: 
+      objectReference: {fileID: 1376141589}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: flag_name
       value: LauraMarketStallBuilt
@@ -385590,7 +385556,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[0].item_id
@@ -385598,7 +385564,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[1].item_id
-      value: rope
+      value: iron_bar
+      objectReference: {fileID: 0}
+    - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
+      propertyPath: itemsRequired.Array.data[2].item_id
+      value: cotton
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[0].item_name
@@ -385606,15 +385576,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[1].item_name
-      value: Rope
+      value: Iron Bar
+      objectReference: {fileID: 0}
+    - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
+      propertyPath: itemsRequired.Array.data[2].item_name
+      value: Cotton
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[0].item_amount
-      value: 4
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[1].item_amount
-      value: 2
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
+      propertyPath: itemsRequired.Array.data[2].item_amount
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5801764530001404078, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: m_Radius
@@ -390891,6 +390869,10 @@ PrefabInstance:
     - target: {fileID: 7588184623682405708, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1120
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -534930,6 +534912,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CarrotBreakable (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 5398995712071764973, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
+      propertyPath: unique_id
+      value: 1124
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -552596,6 +552582,10 @@ PrefabInstance:
     - target: {fileID: 3609035529120480400, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7627445386374375275, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
+      propertyPath: unique_id
+      value: 1112
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -608459,6 +608449,10 @@ PrefabInstance:
     - target: {fileID: 3609035529120480400, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7627445386374375275, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
+      propertyPath: unique_id
+      value: 1123
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -829810,6 +829804,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7627445386374375275, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
+      propertyPath: unique_id
+      value: 1113
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -941247,6 +941245,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CarrotBreakable (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 5398995712071764973, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
+      propertyPath: unique_id
+      value: 1127
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1033707,6 +1033709,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (24)
       objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1121
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1061982,6 +1061988,10 @@ PrefabInstance:
     - target: {fileID: 4686389484512475197, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
       propertyPath: m_Name
       value: CarrotBreakable (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5398995712071764973, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
+      propertyPath: unique_id
+      value: 1122
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1136614,6 +1136624,80 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3230203587510099513, guid: 533bd3caffeab714e834f362f1216fcc, type: 3}
   m_PrefabInstance: {fileID: 1376034698}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1376141588
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1518304572}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.7898846
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8772802
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.2498045
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.53
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.53236496
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.5002659
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.492807
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.47271854
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 3.826
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 89.21
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 86.981
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+      propertyPath: m_Name
+      value: Paper (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+--- !u!4 &1376141589 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e3b07f58fc1a60c47a0a11675323e4ef, type: 3}
+  m_PrefabInstance: {fileID: 1376141588}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1376296576
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1149275,6 +1149359,10 @@ PrefabInstance:
     - target: {fileID: 7588184623682405708, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1128
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1221747,7 +1221835,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SaveEnabledState
   SaveWhenActive: 1
   OnlyCheckSelfActive: 0
-  unique_id: 0
+  unique_id: 1114
 --- !u!4 &1478748454
 Transform:
   m_ObjectHideFlags: 0
@@ -1243866,6 +1243954,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1125
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1251257,7 +1251349,6 @@ Transform:
   - {fileID: 1055484172}
   - {fileID: 2039069062}
   - {fileID: 910341304}
-  - {fileID: 38831146}
   - {fileID: 1302413512}
   - {fileID: 918497142}
   - {fileID: 336860755}
@@ -1251267,6 +1251358,7 @@ Transform:
   - {fileID: 1273343506}
   - {fileID: 1758114523}
   - {fileID: 761651107}
+  - {fileID: 1376141589}
   m_Father: {fileID: 458899357}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1518552882 stripped
@@ -1305826,6 +1305918,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1111
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1358898,6 +1358994,10 @@ PrefabInstance:
     - target: {fileID: 4686389484512475197, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
       propertyPath: m_Name
       value: CarrotBreakable (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5398995712071764973, guid: e5de2d4ea01b2754694285f898f6b75d, type: 3}
+      propertyPath: unique_id
+      value: 1118
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1603478,6 +1603578,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cotton_Plant_Breakable (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 9190608125014149439, guid: 6825cd5a9355a5448b54af26256bc87d, type: 3}
+      propertyPath: unique_id
+      value: 1119
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1734529,6 +1734633,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7627445386374375275, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
+      propertyPath: unique_id
+      value: 1116
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1752378,6 +1752486,10 @@ PrefabInstance:
     - target: {fileID: 3609035529120480400, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7627445386374375275, guid: 951c955cbf7fdee4182d3d553f36793b, type: 3}
+      propertyPath: unique_id
+      value: 1117
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
