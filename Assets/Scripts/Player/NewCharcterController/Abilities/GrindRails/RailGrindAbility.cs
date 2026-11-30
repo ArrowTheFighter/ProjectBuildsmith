@@ -104,6 +104,8 @@ public class RailGrindAbility : PlayerAbility
                 characterMovement.rb.linearVelocity = Vector3.zero;
                 characterMovement.readyToJump = false;
 
+                GetComponentInChildren<RailGrindAudioController>().PlaySound();
+
                 return;
                 //characterMovement.OverrideGravity = false;
             }
@@ -192,6 +194,8 @@ public class RailGrindAbility : PlayerAbility
         storedVelocity = Vector3.zero;
         Invoke("ResetReadyToJump",0.1f);
         characterMovement.GetComponent<LongFallReset>().ResetTime();
+
+        GetComponentInChildren<RailGrindAudioController>().StopSound();
     }
 
     void ResetReadyToJump()
