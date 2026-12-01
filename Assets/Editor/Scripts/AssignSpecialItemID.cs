@@ -111,7 +111,7 @@ public class AssignSpecialItemID : Button
 
     private static void AssignIDsToSpecialItemPickups()
     {
-        SpecialItemPickup[] pickups = GameObject.FindObjectsByType<SpecialItemPickup>(FindObjectsSortMode.None);
+        SpecialItemPickup[] pickups = GameObject.FindObjectsByType<SpecialItemPickup>(FindObjectsInactive.Include,FindObjectsSortMode.None);
         HashSet<int> usedIDs = new HashSet<int>();
 
         int changedCount = 0;
@@ -233,7 +233,7 @@ public class AssignSpecialItemID : Button
 
     private static void AssignIDsToDialogWorkers()
     {
-        DialogWorker[] dialogWorkers = GameObject.FindObjectsByType<DialogWorker>(FindObjectsSortMode.None);
+        DialogWorker[] dialogWorkers = GameObject.FindObjectsByType<DialogWorker>(FindObjectsInactive.Include,FindObjectsSortMode.None);
         HashSet<int> usedIDs = new HashSet<int>();
         int changedCount = 0;
         // Collect existing IDs
