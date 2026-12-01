@@ -345431,7 +345431,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
   m_PrefabInstance: {fileID: 1300957255}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1079695932}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9607afea8e379b044ba5ecc7431dceb7, type: 3}
@@ -650960,7 +650960,7 @@ PrefabInstance:
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 955239166}
+      objectReference: {fileID: 955239163}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -650980,7 +650980,7 @@ PrefabInstance:
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 406359123}
+      objectReference: {fileID: 1079695932}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -651007,7 +651007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: SetCanInteract
+      value: SetActive
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
@@ -651027,11 +651027,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: SetCanInteract
+      value: SetActive
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: RepairStructure, Assembly-CSharp
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
@@ -651051,7 +651051,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: RepairStructure, Assembly-CSharp
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
@@ -890827,6 +890827,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2f606dc2e2c6c1042a6c15f8066a5676, type: 3}
+--- !u!1 &1079695932 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
+  m_PrefabInstance: {fileID: 1300957255}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1079848608
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1075985,11 +1075990,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: CInteract
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: flag_name
@@ -1580937,11 +1580942,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: CInteract
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: flag_name
@@ -1730067,11 +1730072,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4626380792983291114, guid: f9eab09eb61d29a4c9090f988fab9975, type: 3}
       propertyPath: m_LocalScale.z
-      value: 12.986493
+      value: 8.264864
       objectReference: {fileID: 0}
     - target: {fileID: 4626380792983291114, guid: f9eab09eb61d29a4c9090f988fab9975, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 863.36
+      value: 864.17
       objectReference: {fileID: 0}
     - target: {fileID: 4626380792983291114, guid: f9eab09eb61d29a4c9090f988fab9975, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1730079,7 +1730084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4626380792983291114, guid: f9eab09eb61d29a4c9090f988fab9975, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 450.64
+      value: 448
       objectReference: {fileID: 0}
     - target: {fileID: 4626380792983291114, guid: f9eab09eb61d29a4c9090f988fab9975, type: 3}
       propertyPath: m_LocalRotation.w
