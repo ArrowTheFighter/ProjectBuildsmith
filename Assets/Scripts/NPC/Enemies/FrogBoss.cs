@@ -391,6 +391,8 @@ public class FrogBoss : MonoBehaviour,IDamagable
         if(!canTakeDamage) return;
         print("Taking damage!");
 
+        ScriptRefrenceSingleton.instance.soundFXManager.PlayAllSoundCollection(transform, TakeDamageAudioCollection);
+
         health--;
         takeDamageParticle.Play();
         animator.SetTrigger("damaged");
