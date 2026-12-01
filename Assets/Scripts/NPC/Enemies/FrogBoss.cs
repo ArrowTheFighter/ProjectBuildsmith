@@ -159,6 +159,7 @@ public class FrogBoss : MonoBehaviour,IDamagable
                 {
                     progress = 0;
                     animator.SetTrigger("attack");
+                    ScriptRefrenceSingleton.instance.soundFXManager.PlayAllSoundCollection(transform, AttackAudioCollection);
                 }
 
                 Vector3 currentDirection = ScriptRefrenceSingleton.instance.gameplayUtils.PlayerTransform.position - transform.position;
