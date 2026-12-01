@@ -6,10 +6,17 @@ public class PlayerCheckpointPosition : MonoBehaviour
 {
     public Vector3 pos {get; private set; }
     public bool UseCheckpoints = true;
+    [SerializeField] bool AutoSave = true;
+    [SerializeField] bool AutoSaveInEditor;
 
     void Start()
     {
         pos = transform.position;
+
+#if UNITY_EDITOR
+    if(!AutoSaveInEditor)
+            AutoSave = false;
+#endif
     }
 
     void OnTriggerEnter(Collider other)
@@ -17,6 +24,7 @@ public class PlayerCheckpointPosition : MonoBehaviour
         if (other.tag == "Checkpoint" && UseCheckpoints)
         {
             SetCheckpointPosition(other.transform.position + Vector3.up);
+            if(!AutoSave) return;
             if(gameObject.tag == "Player")
                 ScriptRefrenceSingleton.instance.saveLoadManager.SaveCurrentFile(false);
         }
