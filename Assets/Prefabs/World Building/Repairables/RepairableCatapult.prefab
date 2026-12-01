@@ -596,9 +596,9 @@ MonoBehaviour:
   FinishedStructure: {fileID: 5269314559495937152}
   HologramStructure: {fileID: 3617299752216203410}
   itemsRequired:
-  - item_id: wood
-    item_name: Wood
-    item_amount: 10
+  - item_id: plank
+    item_name: Plank
+    item_amount: 4
   - item_id: rope
     item_name: Rope
     item_amount: 3
@@ -637,6 +637,7 @@ MonoBehaviour:
       m_Calls: []
   EnableOnLoad: 0
   unique_id: 0
+  LoadPriority: 0
   ParticleForceField: {fileID: 1983099823908086411}
   ParticleKillTrigger: {fileID: 2840040499074797216}
   starParticle: {fileID: 4117536505899659254}
@@ -5845,7 +5846,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2419195554080298671
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5864,6 +5865,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -5885,9 +5888,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -5919,7 +5924,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1001 &7023993732997389139
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6349,6 +6353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2a07599cda755b840a55de56b3bce056, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  DestinationTransform: {fileID: 0}
   CatapultArm: {fileID: 6629763247244938832}
   ArmFinalPos: {x: 70, y: 0, z: 0}
   LaunchForwardForce: 28

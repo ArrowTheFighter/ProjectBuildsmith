@@ -28,59 +28,69 @@ MonoBehaviour:
     to gather some materials for it and rebuild it.
   AutoPinQuest: 1
   questObjectives:
-  - rid: 4434710397170483314
-  - rid: 4434710397170483315
-  - rid: 4434710397170483316
-  - rid: 4434710397170483317
-  - rid: 4434710397170483318
+  - rid: 7619302257344905303
+  - rid: 7619302257344905304
+  - rid: 7619302257344905305
+  - rid: 7619302257344905306
+  - rid: 7619302257344905307
+  - rid: 7619302257344905308
   references:
     version: 2
     RefIds:
-    - rid: 4434710397170483314
+    - rid: 7619302257344905303
+      type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
+      data:
+        Description: Talk to Adolin at the Market
+        StopAtThisObjective: 0
+        StayCompleted: 0
+        isComplete: 0
+        ObjectiveIDCollection: 0
+        flag_id: TalkedToAdolinMarket
+    - rid: 7619302257344905304
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
-        Description: Craft <style=Item>10 wood</style> <itemamount=plank>/10
+        Description: Craft <style=Item>4 planks</style> <itemamount=plank>/4
         StopAtThisObjective: 0
         StayCompleted: 1
-        isComplete: 1
-        ObjectiveIDCollection: 0
-        Item_ID: wood
-        Item_Amount: 10
-    - rid: 4434710397170483315
+        isComplete: 0
+        ObjectiveIDCollection: 1
+        Item_ID: plank
+        Item_Amount: 4
+    - rid: 7619302257344905305
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
         Description: Craft <style=Item>3 ropes</style> <itemamount=rope>/3
         StopAtThisObjective: 0
         StayCompleted: 1
-        isComplete: 1
-        ObjectiveIDCollection: 0
+        isComplete: 0
+        ObjectiveIDCollection: 1
         Item_ID: rope
-        Item_Amount: 3
-    - rid: 4434710397170483316
+        Item_Amount: 1
+    - rid: 7619302257344905306
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
         Description: Craft <style=Item>2 cogs</style> <itemamount=cog>/2
-        StopAtThisObjective: 1
+        StopAtThisObjective: 0
         StayCompleted: 1
-        isComplete: 1
-        ObjectiveIDCollection: 0
+        isComplete: 0
+        ObjectiveIDCollection: 1
         Item_ID: cog
         Item_Amount: 2
-    - rid: 4434710397170483317
+    - rid: 7619302257344905307
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
       data:
         Description: Rebuild the catapult next to Adolin
         StopAtThisObjective: 1
         StayCompleted: 1
         isComplete: 0
-        ObjectiveIDCollection: 0
+        ObjectiveIDCollection: 1
         flag_id: AdolinCatapultRepaired
-    - rid: 4434710397170483318
+    - rid: 7619302257344905308
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
       data:
         Description: Talk to Adolin
         StopAtThisObjective: 1
-        StayCompleted: 0
+        StayCompleted: 1
         isComplete: 0
-        ObjectiveIDCollection: 1
+        ObjectiveIDCollection: 2
         flag_id: AdolinTalkedAfterCatapultRepair
