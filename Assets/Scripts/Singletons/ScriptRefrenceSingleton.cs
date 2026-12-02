@@ -44,6 +44,8 @@ public class ScriptRefrenceSingleton : MonoBehaviour
 
     public CompassScript compassScript;
 
+    public SteamAchievementManager steamAchievementManager;
+
     static bool notFirstTimeStarted;
 
     public static bool is_ready;
