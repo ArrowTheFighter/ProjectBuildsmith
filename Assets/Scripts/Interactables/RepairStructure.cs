@@ -21,7 +21,7 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
     public item_requirement[] required_items => itemsRequiredDisplay;
     public Action<float> requiredItemPercentUpdated;
 
-    [SerializeField] List<Item_Check> added_items = new List<Item_Check>();
+    public List<Item_Check> added_items = new List<Item_Check>();
 
     public bool CInteract = true;
     public bool CanInteract { get => CInteract; set { CInteract = value; } }
@@ -376,10 +376,18 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
         // Clamp to 0-1 just in case
         return Mathf.Clamp01(percent);
     }
+
+    public void SetDisplay()
+    {
+        for (int i = 0; i < added_items.Count; i++)
+        {
+            itemsRequiredDisplay[i].item_amount = added_items[i].required_amount - added_items[i].current_amount;
+        }
+    }
 }
 
 [Serializable]
-class Item_Check
+public class Item_Check
 {
     public string item_id;
     public int required_amount;

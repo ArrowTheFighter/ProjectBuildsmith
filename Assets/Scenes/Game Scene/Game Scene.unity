@@ -650960,7 +650960,7 @@ PrefabInstance:
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 955239163}
+      objectReference: {fileID: 955239166}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -650980,7 +650980,7 @@ PrefabInstance:
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1079695932}
+      objectReference: {fileID: 406359123}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -651007,7 +651007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: SetActive
+      value: SetCanInteract
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
@@ -651027,11 +651027,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: SetActive
+      value: SetCanInteract
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UnityEngine.GameObject, UnityEngine
+      value: RepairStructure, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
@@ -651051,7 +651051,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[1].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UnityEngine.GameObject, UnityEngine
+      value: RepairStructure, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6053998421410733908, guid: 7fe64a75a359f884eaffca3840f6c220, type: 3}
       propertyPath: nPC_Events.Array.data[0].run_event.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
@@ -1076020,11 +1076020,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: CInteract
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: flag_name
@@ -1581010,11 +1581010,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: CInteract
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: flag_name
@@ -1693260,6 +1693260,7 @@ MonoBehaviour:
   DialogWorkers: []
   inventoryDataSavers: []
   savedCustsceneBuilders: []
+  repairScripts: []
   canSave: 1
   gameSavedPopup: {fileID: 1775628954}
 --- !u!1001 &2069060101

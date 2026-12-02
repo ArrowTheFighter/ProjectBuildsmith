@@ -9,6 +9,7 @@ using Newtonsoft.Json;
 using Unity.Cinemachine;
 using DS.ScriptableObjects;
 using EasyTextEffects.Editor.MyBoxCopy.Extensions;
+using Unity.VisualScripting;
 
 public class SaveLoadManager : MonoBehaviour
 {
@@ -46,6 +47,9 @@ public class SaveLoadManager : MonoBehaviour
     //ISavables
     public List<ISaveable> saveables = new List<ISaveable>();
 
+    //Repair Scripts
+    public List<RepairStructure> repairScripts = new List<RepairStructure>();
+
     Queue<GameObject> ObjectsToDestroy = new Queue<GameObject>();
     bool isDeleting;
 
@@ -68,6 +72,9 @@ public class SaveLoadManager : MonoBehaviour
         saveables = FindObjectsByType<MonoBehaviour>( FindObjectsInactive.Include,FindObjectsSortMode.None)
         .OfType<ISaveable>()
         .ToList();
+
+        repairScripts = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include,FindObjectsSortMode.None)
+        .OfType<RepairStructure>().ToList();
 
         int count = saveables.OfType<LoadIfFlag>().Count();
         Debug.Log($"LoadIfFlag saves was {count}");
@@ -246,6 +253,29 @@ public class SaveLoadManager : MonoBehaviour
         //playerSafeZone.transform.position = saveFileStruct.player_position.ToVector3();
         playerSafeZone.transform.eulerAngles = saveFileStruct.player_rotation.ToVector3();
 
+        //Repair Scripts
+        foreach(var repair in repairScripts)
+        {
+            foreach(var saved_repair in saveFileStruct.repair_script_saved)
+            {
+                if (repair.unique_id == saved_repair.unique_id)
+                {
+                    repair.CInteract = saved_repair.can_interact;
+                    foreach(var data in saved_repair.added_items)
+                    {
+                        foreach(var added_item in repair.added_items)
+                        {
+                            if(data.Key == added_item.item_id)
+                            {
+                                added_item.current_amount = data.Value;
+                            }
+                        }
+                    }
+                }
+            }
+            repair.SetDisplay();
+        }
+
         OnSaveLoaded?.Invoke(saveFileStruct);
         Debug.Log("Loaded save file");
         StartCoroutine(SetCanSaveAfterDelay(1));
@@ -402,6 +432,17 @@ public class SaveLoadManager : MonoBehaviour
             saveFile.saved_inventory_savers.Add(new SerializableInventory(inventory.unique_id, inventory.savedSlots));
         }
 
+        //Repair Scripts
+        foreach(var repair in repairScripts)
+        {
+            Dictionary<string,int> added_items = new Dictionary<string, int>();
+            foreach(var data in repair.added_items)
+            {
+                added_items.Add(data.item_id,data.current_amount);
+            }
+            saveFile.repair_script_saved.Add(new SaveableRepairInfo(repair.unique_id,repair.CInteract,added_items));
+        }
+
         string json = JsonConvert.SerializeObject(saveFile, Formatting.Indented); // true = pretty print
         File.WriteAllText(SaveFile, json);
         Debug.Log("Saved settings to " + SaveFile);
@@ -465,6 +506,7 @@ public class SaveFileStruct
         saved_inventory_savers = new List<SerializableInventory>();
         unlocked_recipes = new List<string>();
         crafted_items = new Dictionary<string, int>();
+        repair_script_saved = new List<SaveableRepairInfo>();
     }
 
     public string file_name;
@@ -512,6 +554,9 @@ public class SaveFileStruct
 
     //Inventory Data Savers
     public List<SerializableInventory> saved_inventory_savers;
+
+    //Repair Scripts
+    public List<SaveableRepairInfo> repair_script_saved;
 
 
 }
@@ -565,5 +610,21 @@ public class SerializableInventory
             saved_inventory_slots.Add(new SaveableInventroySlot(slot));
         }
     }
+
+}
+
+[Serializable]
+public struct SaveableRepairInfo
+{
+    public SaveableRepairInfo(int _id, bool _can_interact, Dictionary<string,int> _added_items)
+    {
+        unique_id = _id;
+        can_interact = _can_interact;
+        added_items = _added_items;
+    }
+
+    public int unique_id;
+    public bool can_interact;
+    public Dictionary<string,int> added_items;
 
 }
