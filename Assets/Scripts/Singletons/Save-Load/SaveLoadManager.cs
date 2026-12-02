@@ -144,6 +144,40 @@ public class SaveLoadManager : MonoBehaviour
         }
     }
 
+    public bool CheckIfFileExists(string file_name)
+    {
+        InsureFilePathExists();
+        string SaveFile = Path.Combine(FilePath, file_name + ".txt");
+        if (!File.Exists(SaveFile))
+        {
+            return false;
+        }
+
+        try
+        {
+            string json = File.ReadAllText(SaveFile);
+            SaveFileStruct saveFileStruct = JsonConvert.DeserializeObject<SaveFileStruct>(json);
+
+            if (saveFileStruct == null)
+            {
+                Debug.LogError("Save file loaded but failed to read");
+                return false;
+            }
+
+            return true;
+        }
+        catch(JsonException e)
+        {
+            Debug.Log($"JSON deserialization failed: {e.Message}");
+        }
+        catch (IOException e)
+        {
+            Debug.Log($"Could not read save file: {e.Message}");
+        }
+        return false;
+
+    }
+
     public void TryDeleteFile(string file_name)
     {
         InsureFilePathExists();
