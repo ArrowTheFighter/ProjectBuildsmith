@@ -77,7 +77,7 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
         } 
     }
 
-    void Start()
+    public void Initalize()
     {
         itemsRequiredDisplay = new item_requirement[itemsRequired.Length];
         for (int i = 0; i < itemsRequired.Length; i++)
