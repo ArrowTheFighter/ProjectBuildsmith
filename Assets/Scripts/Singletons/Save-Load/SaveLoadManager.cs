@@ -76,6 +76,11 @@ public class SaveLoadManager : MonoBehaviour
         repairScripts = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include,FindObjectsSortMode.None)
         .OfType<RepairStructure>().ToList();
 
+        foreach(var reapairScript in repairScripts)
+        {
+            reapairScript.Initalize();
+        }
+
         int count = saveables.OfType<LoadIfFlag>().Count();
         Debug.Log($"LoadIfFlag saves was {count}");
     }
