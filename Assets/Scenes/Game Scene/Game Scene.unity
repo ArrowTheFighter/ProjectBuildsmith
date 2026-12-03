@@ -1656170,10 +1656170,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2022097510}
-  - component: {fileID: 2022097513}
-  - component: {fileID: 2022097512}
-  - component: {fileID: 2022097511}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: FenceHologram
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1656200,93 +1656197,6 @@ Transform:
   - {fileID: 181644475}
   m_Father: {fileID: 1784780134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &2022097511
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2022097509}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 4.6081543, y: 2.2923584, z: 1.0478516}
-  m_Center: {x: -1.8040771, y: 0.6461792, z: -1.9296875}
---- !u!65 &2022097512
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2022097509}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 2.2923584, z: 4.482544}
-  m_Center: {x: 0, y: 0.6461792, z: -0.21234131}
---- !u!114 &2022097513
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2022097509}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9607afea8e379b044ba5ecc7431dceb7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PROMPT: Repair
-  FinishedStructure: {fileID: 1166475093}
-  HologramStructure: {fileID: 2022097509}
-  itemsRequired:
-  - item_id: plank
-    item_name: Planks
-    item_amount: 10
-  itemsRequiredDisplay: []
-  added_items: []
-  CInteract: 1
-  AddItemsDelay: 0.2
-  is_repaired: 0
-  ScaleInDuration: 0.9
-  ScaleInEase: 18
-  scaleInSize: {x: 0.9, y: 0.9, z: 0.9}
-  ScaleOutDuration: 0.3
-  ScaleOutEase: 19
-  scaleOutSize: {x: 1, y: 1, z: 1}
-  flag_name: HattieFenceRepaired
-  RepairEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  OnLoadSkipEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  EnableOnLoad: 0
-  unique_id: 152
-  LoadPriority: 0
-  ParticleForceField: {fileID: 0}
-  ParticleKillTrigger: {fileID: 0}
-  starParticle: {fileID: 0}
-  itemGatheredParticle: {fileID: 0}
-  StarParticleAudio: []
 --- !u!1001 &2022122678
 PrefabInstance:
   m_ObjectHideFlags: 0
