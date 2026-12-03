@@ -72,31 +72,31 @@ MonoBehaviour:
     - rid: 579703840970375169
       type: {class: ObjectiveCraftItem, ns: , asm: Assembly-CSharp}
       data:
-        Description: Craft 4 <style=item>tree taps</style>
+        Description: Craft <itemamount=tree_tap>/4 <style=item>tree taps</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 3
         Item_ID: tree_tap
         Item_Amount: 4
     - rid: 579703840970375170
       type: {class: ObjectiveCraftItem, ns: , asm: Assembly-CSharp}
       data:
-        Description: Craft 4 <style=item>wood bucket</style>
+        Description: Craft <itemamount=wood_bucket>/4 <style=item>wood bucket</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 3
         Item_ID: wood_bucket
         Item_Amount: 4
     - rid: 579703840970375171
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
-        Description: Collect 4 <style=item>maple sap</style> from the large maple
-          trees
+        Description: Collect <itemamount=maple_sap>/4 <style=item>maple sap</style>
+          from the large maple trees
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 4
         Item_ID: maple_sap
         Item_Amount: 4
@@ -106,26 +106,26 @@ MonoBehaviour:
         Description: Talk to Sponglefritz
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 4
         flag_id: ReturnedToSponglefritzWithSap
     - rid: 579703929334398976
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
-        Description: Collect 10 <style=item>animal hides</style>
+        Description: Collect <itemamount=animal_hide>/10 <style=item>animal hides</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 5
         Item_ID: animal_hide
         Item_Amount: 10
     - rid: 579703929334398977
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
       data:
-        Description: Collect 10 <style=item>sticky sap</style>
+        Description: Collect <itemamount=sticky_sap>/10 <style=item>sticky sap</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 5
         Item_ID: sticky_sap
         Item_Amount: 10

@@ -865967,6 +865967,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1048419762}
+        m_TargetAssemblyTypeName: SetFlagScript, Assembly-CSharp
+        m_MethodName: SetDefaultFlag
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   ItemToDropPrefab: {fileID: 4471739307655942157, guid: 4da71373d217cef46aa9364ef1ecf7a3, type: 3}
   itemDropOffset: {x: 0, y: 0, z: 0}
   itemDropForce: 5
@@ -866013,6 +866025,19 @@ MonoBehaviour:
   Objects_To_enable:
   - {fileID: 1048419756}
   Objects_To_disbale: []
+--- !u!114 &1048419762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1048419756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31081834c1738224880f00391a65e811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SetFlagScript
+  defualt_flag: DefeatedMemoryBoss
 --- !u!1001 &1048549355
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -890990,21 +891015,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
   m_PrefabInstance: {fileID: 1300957255}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1079695933
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079695932}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 546bf51acb4e70146a970cda5a793714, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SaveEnabledState
-  SaveWhenActive: 0
-  OnlyCheckSelfActive: 0
-  unique_id: 1138
 --- !u!114 &1079695934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1076199,7 +1076209,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: flag_name
-      value: RepairedMountainMiniSkyEngine
+      value: RepairedMapleMiniSkyEngine
       objectReference: {fileID: 0}
     - target: {fileID: 9162744274613429573, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       propertyPath: unique_id
@@ -1076312,9 +1076322,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1079695934}
-    - targetCorrespondingSourceObject: {fileID: 8405021084154510802, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1079695933}
   m_SourcePrefab: {fileID: 100100000, guid: 3282435608c8af24982fcd13d4751bf8, type: 3}
 --- !u!1001 &1301176191
 PrefabInstance:
@@ -1115135,6 +1115142,19 @@ MonoBehaviour:
   SaveWhenActive: 0
   OnlyCheckSelfActive: 0
   unique_id: 408
+--- !u!114 &1346178948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1346178936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31081834c1738224880f00391a65e811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SetFlagScript
+  defualt_flag: BrokeTheWindCrystalNode
 --- !u!1001 &1346514407
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1758485,6 +1758505,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5309581338334367444, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1048419761}
+    - targetCorrespondingSourceObject: {fileID: 5309581338334367444, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1048419762}
     - targetCorrespondingSourceObject: {fileID: 2665868703451458200, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 670091902}
@@ -1759043,6 +1759066,34 @@ PrefabInstance:
       propertyPath: RespawnTime
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1346178948}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetDefaultFlag
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SetFlagScript, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200090914503904466, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      propertyPath: onBreakUnityEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 7702041642568119730, guid: 089f45ed782039d49964c193b3844fea, type: 3}
       propertyPath: m_Name
       value: BreakableWindCrystal
@@ -1759054,6 +1759105,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7702041642568119730, guid: 089f45ed782039d49964c193b3844fea, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1346178942}
+    - targetCorrespondingSourceObject: {fileID: 7702041642568119730, guid: 089f45ed782039d49964c193b3844fea, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1346178948}
   m_SourcePrefab: {fileID: 100100000, guid: 089f45ed782039d49964c193b3844fea, type: 3}
 --- !u!1001 &4509018587258998426
 PrefabInstance:
