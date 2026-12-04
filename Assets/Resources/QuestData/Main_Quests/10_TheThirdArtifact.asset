@@ -36,7 +36,8 @@ MonoBehaviour:
   - rid: 579703568355295239
   - rid: 579703568355295240
   - rid: 579703568355295241
-  - rid: 579703568355295242
+  - rid: 7619302327345741917
+  - rid: 7619302327345741919
   references:
     version: 2
     RefIds:
@@ -65,7 +66,7 @@ MonoBehaviour:
         Description: Help Sponglefritz complete his invention
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 1
         flag_id: ReturnedToSponglefritzWithSap
     - rid: 579703568355295237
@@ -74,7 +75,7 @@ MonoBehaviour:
         Description: Reach the mesa islands
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 2
         flag_id: MesaBiomeEntered
     - rid: 579703568355295239
@@ -83,7 +84,7 @@ MonoBehaviour:
         Description: Locate and collect the next artifact at the mesa ruins
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 3
         Item_ID: artifact_3
         Item_Amount: 1
@@ -93,7 +94,7 @@ MonoBehaviour:
         Description: Return to <style=Cornelius>Cornelius</style> in <style=location>Hammerstead</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 4
         flag_id: ReturnedToCorneliusInHammersteadWithThirdArtifact
     - rid: 579703568355295241
@@ -103,15 +104,24 @@ MonoBehaviour:
           engine</style>
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 5
         flag_id: PlacedThirdArtifactInSkyEngine
-    - rid: 579703568355295242
+    - rid: 7619302327345741917
+      type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
+      data:
+        Description: Defeat <style=MAC>MAC</style>
+        StopAtThisObjective: 1
+        StayCompleted: 1
+        isComplete: 0
+        ObjectiveIDCollection: 6
+        flag_id: MacBossKilled
+    - rid: 7619302327345741919
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
       data:
         Description: Talk to <style=Cornelius>Cornelius</style>
         StopAtThisObjective: 1
         StayCompleted: 1
         isComplete: 0
-        ObjectiveIDCollection: 5
+        ObjectiveIDCollection: 6
         flag_id: TalkedToCorneliusAtHammersteadSkyEngineAfterThirdArtifact
