@@ -24,8 +24,8 @@ MonoBehaviour:
   ID: AStickySituation
   QuestName: A Sticky Situation
   Description: Sponglefritz seems to have gotten himself stuck to a tree with maple
-    sap. I'll need to get some water from the lake to help free him before I can
-    help him further.
+    sap. I'll need to get some water from the lake to help free him before he can
+    help me.
   AutoPinQuest: 1
   questObjectives:
   - rid: 579703546138329095
@@ -135,6 +135,6 @@ MonoBehaviour:
         Description: Talk to Sponglefritz
         StopAtThisObjective: 1
         StayCompleted: 1
-        isComplete: 0
+        isComplete: 1
         ObjectiveIDCollection: 5
         flag_id: ObtainRailGrindBootsFromSponglefritz
