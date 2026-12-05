@@ -10,6 +10,9 @@ public class SimonSaysColorCrystalDisplay : MonoBehaviour
     bool playingSequence;
     Material material;
 
+    [Header("Audio")]
+    [SerializeField] AudioCollection ShowColorSoundCollection;
+
     void Start()
     {
         SetMaterialColor(4);
@@ -29,6 +32,7 @@ public class SimonSaysColorCrystalDisplay : MonoBehaviour
         for (int i = 0; i < colorCrystals.Count; i++)
         {
             SetMaterialColor((int)colorCrystals[i].crystalColor);
+            ScriptRefrenceSingleton.instance.soundFXManager.PlayAllSoundCollection(transform, ShowColorSoundCollection);
             yield return new WaitForSeconds(ColorDelay);
             SetMaterialColor(4);
             yield return new WaitForSeconds(GreyDelay);

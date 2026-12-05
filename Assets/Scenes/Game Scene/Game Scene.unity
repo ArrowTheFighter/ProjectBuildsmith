@@ -569833,6 +569833,129 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 670091905}
+        m_TargetAssemblyTypeName: CutscenePlayAudio, Assembly-CSharp
+        m_MethodName: PlayAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!82 &670091904
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158908698}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: b17697c725833b6478c4fbb41f119f87, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.6
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &670091905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158908698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67ff2e653fe6d5247a64b8024e5c9887, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CutscenePlayAudio
+  audioSource: {fileID: 670091904}
+  AudioList: []
 --- !u!1001 &670366493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -678214,6 +678337,11 @@ MonoBehaviour:
   - {fileID: 1531501178}
   - {fileID: 1005582279}
   - {fileID: 844286951}
+  ShowColorSoundCollection:
+    AudioID: 
+    audioClip: {fileID: 8300000, guid: ef4620476d6b6c0448eff37d8ee82ad9, type: 3}
+    audioClipVolume: 0.2
+    audioClipPitch: 1
 --- !u!1001 &802532111
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -882052,6 +882180,11 @@ MonoBehaviour:
   itemDropForce: 5
   TakeDamageParticle: {fileID: 3859624878908350495}
   DeathParticlePrefab: {fileID: 6614607439724785086, guid: 5eb14546eab8700449206c0e6f60b453, type: 3}
+  TakeDamageAudioCollection:
+    AudioID: 
+    audioClip: {fileID: 8300000, guid: eb192702f5d0d434aae6bf0198d822ee, type: 3}
+    audioClipVolume: 0.6
+    audioClipPitch: 0.8
 --- !u!135 &1048419759
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -882106,6 +882239,103 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SetFlagScript
   defualt_flag: DefeatedMemoryBoss
+--- !u!82 &1048419763
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1048419756}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 218f432f7e81d1b4984f7bbcf51c371d, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.6
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 50
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1048549355
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1322866,6 +1323096,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1580431668}
   - component: {fileID: 1580431667}
+  - component: {fileID: 1580431669}
   m_Layer: 0
   m_Name: BossStartCutscene
   m_TagString: Untagged
@@ -1322909,6 +1323140,18 @@ MonoBehaviour:
             - m_Target: {fileID: 1048419761}
               m_TargetAssemblyTypeName: EnableObject, Assembly-CSharp
               m_MethodName: Enable_Objects
+              m_Mode: 1
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: 
+                m_BoolArgument: 0
+              m_CallState: 2
+            - m_Target: {fileID: 1580431669}
+              m_TargetAssemblyTypeName: CutscenePlayAudio, Assembly-CSharp
+              m_MethodName: PlayAudio
               m_Mode: 1
               m_Arguments:
                 m_ObjectArgument: {fileID: 0}
@@ -1322978,6 +1323221,20 @@ Transform:
   - {fileID: 927691428}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1580431669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1580431666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67ff2e653fe6d5247a64b8024e5c9887, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CutscenePlayAudio
+  audioSource: {fileID: 1048419763}
+  AudioList: []
 --- !u!1001 &1580541576
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1382711,6 +1382968,11 @@ MonoBehaviour:
   - {fileID: 152743501}
   - {fileID: 1931883048}
   - {fileID: 1198424733}
+  ShowColorSoundCollection:
+    AudioID: 
+    audioClip: {fileID: 8300000, guid: ef4620476d6b6c0448eff37d8ee82ad9, type: 3}
+    audioClipVolume: 0.2
+    audioClipPitch: 1
 --- !u!1001 &1653132330
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1427439,6 +1427701,11 @@ MonoBehaviour:
   - {fileID: 1424150192}
   - {fileID: 350844076}
   - {fileID: 733058100}
+  ShowColorSoundCollection:
+    AudioID: 
+    audioClip: {fileID: 8300000, guid: ef4620476d6b6c0448eff37d8ee82ad9, type: 3}
+    audioClipVolume: 0.2
+    audioClipPitch: 1
 --- !u!4 &1709928805 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b69b9fe81df6685428e20a538f10448c, type: 3}
@@ -1791812,9 +1792079,18 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5309581338334367444, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1048419762}
+    - targetCorrespondingSourceObject: {fileID: 5309581338334367444, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1048419763}
     - targetCorrespondingSourceObject: {fileID: 2665868703451458200, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 670091902}
+    - targetCorrespondingSourceObject: {fileID: 2665868703451458200, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 670091905}
+    - targetCorrespondingSourceObject: {fileID: 2665868703451458200, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 670091904}
   m_SourcePrefab: {fileID: 100100000, guid: ff7b66e5a6e76e5408f0cc5efbc21ac4, type: 3}
 --- !u!198 &3859624878908350495 stripped
 ParticleSystem:

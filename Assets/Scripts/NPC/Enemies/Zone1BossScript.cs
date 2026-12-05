@@ -27,6 +27,9 @@ public class Zone1BossScript : MonoBehaviour, IDamagable
     public ParticleSystem TakeDamageParticle;
     public GameObject DeathParticlePrefab;
 
+    [Header("Audio")]
+    [SerializeField] AudioCollection TakeDamageAudioCollection;
+
     enum BossStates 
     {
         InitalState   = 0,
@@ -113,6 +116,7 @@ public class Zone1BossScript : MonoBehaviour, IDamagable
         }
 
         Health--;
+        ScriptRefrenceSingleton.instance.soundFXManager.PlayAllSoundCollection(transform,TakeDamageAudioCollection);
         if(Health <= 0)
         {
             print("We should die now");
