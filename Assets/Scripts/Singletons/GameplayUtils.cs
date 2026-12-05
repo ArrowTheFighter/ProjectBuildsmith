@@ -52,8 +52,8 @@ public class GameplayUtils : MonoBehaviour
     public RecipeDatabase RecipeDatabase;
     public Dictionary<string, int> ItemsCrafted = new Dictionary<string, int>();
     [Header("DemoEndScreen")]
-    public GameObject DemoEndScreenUI;
-    public GameObject DemoEndScreenDefaultButton;
+    public GameObject EndScreenUI;
+    public GameObject EndScreenDefaultButton;
 
     [Header("CollectAllGemsScreen")]
     public GameObject CollectAllGemsScreenUI;
@@ -570,10 +570,10 @@ public class GameplayUtils : MonoBehaviour
     public void OpenDemoEndScreen()
     {
         PauseMenuIsOpen = true;
-        DemoEndScreenUI.SetActive(true);
+        EndScreenUI.SetActive(true);
         OpenMenu();
         ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = DemoEndScreenDefaultButton;
+        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = EndScreenDefaultButton;
         ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
 
         Invoke("OpenDemoEndScreenDelay", 0.1f);
@@ -589,7 +589,7 @@ public class GameplayUtils : MonoBehaviour
     {
         PauseMenuIsOpen = false;
         CloseMenu();
-        DemoEndScreenUI.SetActive(false);
+        EndScreenUI.SetActive(false);
         Time.timeScale = 1;
         ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
     }

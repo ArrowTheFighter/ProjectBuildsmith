@@ -18919,7 +18919,7 @@ GameObject:
   - component: {fileID: 23007699}
   - component: {fileID: 23007698}
   m_Layer: 5
-  m_Name: Text (TMP) (1)
+  m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18964,13 +18964,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'You''ve reached the end of the storyline in the Demo, but there will be
-    more coming soon! Feel free to keep exploring, enjoy side content, or see if
-    you can collect every gem until then.
+  m_text: 'The floating islands were saved and you became the hero
 
 
-    Please consider supporting us by
-    wishlisting the game. Thank you!'
+    YAY!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 75190f20f7ab780468d104e706b74196, type: 2}
   m_sharedMaterial: {fileID: 7911930932754750906, guid: 75190f20f7ab780468d104e706b74196, type: 2}
@@ -18997,7 +18994,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30.95
+  m_fontSize: 55.75
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -541982,7 +541979,7 @@ GameObject:
   - component: {fileID: 636702894}
   - component: {fileID: 636702893}
   m_Layer: 5
-  m_Name: DemoEndScreen
+  m_Name: EndScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -549737,7 +549734,7 @@ GameObject:
   - component: {fileID: 645227390}
   - component: {fileID: 645227389}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -549782,7 +549779,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: <font-weight=500>Thanks for playing the Demo!
+  m_text: <font-weight=500>The Story Ends
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 75190f20f7ab780468d104e706b74196, type: 2}
   m_sharedMaterial: {fileID: 7911930932754750906, guid: 75190f20f7ab780468d104e706b74196, type: 2}
@@ -660746,7 +660743,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &781355203
 RectTransform:
   m_ObjectHideFlags: 0
@@ -763776,6 +763773,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 166000327}
     - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
+      propertyPath: EndScreenUI
+      value: 
+      objectReference: {fileID: 636702891}
+    - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
       propertyPath: playerAudio
       value: 
       objectReference: {fileID: 1379781248}
@@ -763851,6 +763852,10 @@ PrefabInstance:
       propertyPath: CollectAllGemsScreenUI
       value: 
       objectReference: {fileID: 649851011}
+    - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
+      propertyPath: EndScreenDefaultButton
+      value: 
+      objectReference: {fileID: 858949631}
     - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
       propertyPath: UI_Canvases.Array.size
       value: 3
