@@ -47,6 +47,9 @@ public class FrogBoss : MonoBehaviour,IDamagable
     [SerializeField] AudioCollection AttackAudioCollection;
     [SerializeField] AudioCollection TakeDamageAudioCollection;
 
+    [Header("Flag Set On Killed")]
+    [SerializeField] string OnKilledFlagSet;
+
     enum jumpingState
     {
         BreakingPlatforms,
@@ -377,6 +380,8 @@ public class FrogBoss : MonoBehaviour,IDamagable
         rigidbody.AddForce(Vector3.up * 5, ForceMode.Impulse);
 
         Instantiate(deathParticlePrefab,transform.position,Quaternion.identity); 
+
+        FlagManager.Set_Flag(OnKilledFlagSet);
 
         gameObject.SetActive(false);
     }

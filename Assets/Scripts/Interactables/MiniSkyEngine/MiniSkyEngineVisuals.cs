@@ -112,6 +112,7 @@ public class MiniSkyEngineVisuals : MonoBehaviour
     void OnTriggerEnter(Collider collider)
     {
         if (finished) return;
+        if (!repairStructure.CInteract) return;
         if (collider.gameObject.layer == LayerMask.NameToLayer("Player") &&
             collider.gameObject.CompareTag("Player"))
         {
