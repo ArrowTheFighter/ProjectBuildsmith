@@ -1232398,6 +1232398,7 @@ GameObject:
   - component: {fileID: 1432615724}
   - component: {fileID: 1432615723}
   - component: {fileID: 1432615725}
+  - component: {fileID: 1432615726}
   m_Layer: 5
   m_Name: RecipesVerticleGroup
   m_TagString: Untagged
@@ -1232494,6 +1232495,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_HorizontalFit: 0
   m_VerticalFit: 2
+--- !u!114 &1432615726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1432615721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5cb0a1308d076e47981e24cb61e8c3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScrollRectController
+  scrollRect: {fileID: 1432615723}
+  scrollInput: {fileID: 4993404811007973436, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  scrollSpeed: 3
 --- !u!1001 &1432652257
 PrefabInstance:
   m_ObjectHideFlags: 0
