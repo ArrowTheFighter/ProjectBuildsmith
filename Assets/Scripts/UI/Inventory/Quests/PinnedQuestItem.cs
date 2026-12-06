@@ -13,7 +13,8 @@ public class PinnedQuestItem : MonoBehaviour
     public void SetQuestText(QuestData questData)
     {
         storedQuestData = questData;
-        QuestName.text = questData.QuestName;
+        QuestName.GetComponent<TextFormater>().SetText(questData.QuestName);
+        Debug.Log($"Setting quest name to: {questData.QuestName}",gameObject);
         string QuestText = "";
         QuestObjectivesTextBox.text = "";
         // for (int i = 0; i < questData.questObjectives.Count; i++)

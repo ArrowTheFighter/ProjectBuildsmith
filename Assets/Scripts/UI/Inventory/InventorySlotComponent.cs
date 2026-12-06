@@ -14,6 +14,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
     public bool  IsHotbar;
     public bool Selected;
     public bool PlayerCanPlace = true;
+    [SerializeField] bool returnToInventoryOnInvetoryClosed;
     public Image slotImage;
     public TextMeshProUGUI slotText;
     public TextMeshProUGUI slotAmountText;
@@ -34,6 +35,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Submit"].performed += ControllerMainPress;
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Cancel"].performed += ControllerSecondaryPress;
         ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.OnInventoryClosed += UnsubscribeFromItemPopups;
+        ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.OnInventoryClosed += TryReturnSlotToInventory;
         ScriptRefrenceSingleton.instance.gameplayUtils.OnStartMoveToMainMenu += UnBindInputs;
     }
 
@@ -44,6 +46,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Submit"].performed -= ControllerMainPress;
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Cancel"].performed -= ControllerSecondaryPress;
         ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.OnInventoryClosed -= UnsubscribeFromItemPopups;
+        ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.OnInventoryClosed -= TryReturnSlotToInventory;
     }
 
     void Start()
@@ -55,6 +58,15 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
         }
         //ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.OnInventoryClosed += UnsubscribeFromItemPopups;
         SelectionWatcher.OnSelectionChanged += HandleSelectionChange;
+    }
+
+    void TryReturnSlotToInventory()
+    {
+        if(!returnToInventoryOnInvetoryClosed) return;
+        if(inventorySlot.isEmpty) return;
+        ItemData itemData = ScriptRefrenceSingleton.instance.gameplayUtils.GetItemDataByID(inventorySlot.inventoryItemStack.ID);
+        ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.AddItemToInventory(itemData, inventorySlot.inventoryItemStack.Amount);
+        RemoveItemFromSlot(false);
     }
 
     void OnDisable()
