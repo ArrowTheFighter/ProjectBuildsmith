@@ -31,10 +31,18 @@ public class UIInputHandler : MonoBehaviour
             {
                 EventSystem.current.SetSelectedGameObject(defaultButton);
             }
+            if (ScriptRefrenceSingleton.instance.gameplayUtils.GetOpenMenu())
+            {
+                ScriptRefrenceSingleton.instance.gameplayUtils.mouseLock_script.Capture_Mouse();
+            }
         }
         else if (currentScheme == "Keyboard&Mouse")
         {
             EventSystem.current.SetSelectedGameObject(null);
+            if(ScriptRefrenceSingleton.instance.gameplayUtils.GetOpenMenu())
+            {
+                ScriptRefrenceSingleton.instance.gameplayUtils.mouseLock_script.Release_Mouse();
+            }
         }
         OnSchemeChange?.Invoke(currentScheme);
 

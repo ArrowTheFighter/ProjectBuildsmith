@@ -17,7 +17,7 @@ public class GameplayUtils : MonoBehaviour
 {
 
     [SerializeField] public Transform PlayerTransform;
-    [SerializeField] MouseLock mouseLock_script;
+    [SerializeField] public MouseLock mouseLock_script;
     [SerializeField] CinemachineInputAxisController cameraInputComponent;
     [SerializeField] public CinemachineBrain cinemachineBrain;
     //[SerializeField] public PlayerMovement playerMovement_script;
@@ -497,7 +497,10 @@ public class GameplayUtils : MonoBehaviour
 
     public void OpenMenu()
     {
-        mouseLock_script.Release_Mouse();
+        if(ScriptRefrenceSingleton.instance.uIInputHandler.currentScheme == "Keyboard&Mouse")
+        {
+            mouseLock_script.Release_Mouse();
+        }
         cameraInputComponent.enabled = false;
         ScriptRefrenceSingleton.instance.gameplayInput.SwitchToUI();
         //playerMovement_script.can_control_player = false;
