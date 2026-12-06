@@ -726561,6 +726561,7 @@ GameObject:
   - component: {fileID: 841519246}
   - component: {fileID: 841519245}
   - component: {fileID: 841519244}
+  - component: {fileID: 841519247}
   m_Layer: 2
   m_Name: ForceRoseToMove
   m_TagString: Untagged
@@ -726630,13 +726631,13 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
-      - m_Target: {fileID: 402185524}
-        m_TargetAssemblyTypeName: NPCFollowTargetInput, Assembly-CSharp
-        m_MethodName: SetTargetTransform
-        m_Mode: 2
+      - m_Target: {fileID: 841519247}
+        m_TargetAssemblyTypeName: TeleportObject, Assembly-CSharp
+        m_MethodName: Teleport
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 1884702709}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Transform, UnityEngine
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -726663,6 +726664,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 14.56
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &841519247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841519242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01e88f38e0f5fc844a46965d54ca0260, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TeleportObject
+  ObjectToMove: {fileID: 1698027102}
+  PosToTeleportTo: {fileID: 1884702709}
+  FaceTargetsRotation: 0
 --- !u!4 &841556556 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7827798135033369688, guid: 3a47cff2d22b9e040ad34861c883d7ba, type: 3}
@@ -784191,6 +784207,10 @@ PrefabInstance:
       propertyPath: animationEvents
       value: 
       objectReference: {fileID: 1133609849}
+    - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
+      propertyPath: RoseTargetObject
+      value: 
+      objectReference: {fileID: 1698027102}
     - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
       propertyPath: black_fade_cover
       value: 

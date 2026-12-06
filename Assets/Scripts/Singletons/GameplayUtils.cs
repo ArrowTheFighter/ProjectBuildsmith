@@ -67,6 +67,9 @@ public class GameplayUtils : MonoBehaviour
 
     public event Action OnStartMoveToMainMenu;
 
+    [Header("Rose target debug")]
+    [SerializeField] GameObject RoseTargetObject;
+
     void Awake()
     {
 
@@ -262,6 +265,9 @@ public class GameplayUtils : MonoBehaviour
                     Debug.Log("Unlocking grind rail ability");
                 }
                 break;
+            case "showrosetarget":
+                RoseTargetObject.GetComponent<MeshRenderer>().enabled = !RoseTargetObject.GetComponent<MeshRenderer>().enabled;
+            break;
         }
         // string id = callback.Args["-i"];
         // int amount = int.Parse(callback.Args["-a"]);
