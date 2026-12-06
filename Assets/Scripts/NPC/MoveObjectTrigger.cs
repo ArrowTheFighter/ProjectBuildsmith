@@ -22,19 +22,23 @@ public class MoveObjectTrigger : MonoBehaviour
         {
             if (OnlyOnce && activated) return;
                 Activate();
+                return;
         }
         else if (OnlyForPlayer && other.tag == "Player")
         {
 
             if (OnlyOnce && activated) return;
             Activate();
+            return;
         }
         else
         {
+            Debug.Log($"Activating move Object trigger for {other.gameObject.name}",other.gameObject);
             if (other.GetComponent<CharacterMovement>() != null)
             {
                 if (OnlyOnce && activated) return;
                 Activate();
+                return;
             }
         }
     }
