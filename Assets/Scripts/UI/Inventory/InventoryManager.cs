@@ -68,8 +68,8 @@ public class InventoryManager : MonoBehaviour
 
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Inventory"].performed += ToggleInventory;
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Submit"].performed += CloseInventoryFromInteract;
-        ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Quests"].performed += ToggleQuests;
-        ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["CloseQuests"].performed += ToggleQuests;
+        // ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Quests"].performed += ToggleQuests;
+        // ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["CloseQuests"].performed += ToggleQuests;
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["CloseInventory"].performed += ToggleInventory;
 
         ScriptRefrenceSingleton.instance.gameplayUtils.OnStartMoveToMainMenu += UnBindInputs;
@@ -81,8 +81,8 @@ public class InventoryManager : MonoBehaviour
 
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Inventory"].performed -= ToggleInventory;
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Submit"].performed -= CloseInventoryFromInteract;
-        ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Quests"].performed -= ToggleQuests;
-        ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["CloseQuests"].performed -= ToggleQuests;
+        // ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["Quests"].performed -= ToggleQuests;
+        // ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["CloseQuests"].performed -= ToggleQuests;
         ScriptRefrenceSingleton.instance.gameplayInput.playerInput.actions["CloseInventory"].performed -= ToggleInventory;
 
         FlagManager.OnFlagSet -= QuestsObjectiveCheck;
