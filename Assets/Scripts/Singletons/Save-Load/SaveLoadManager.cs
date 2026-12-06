@@ -50,6 +50,9 @@ public class SaveLoadManager : MonoBehaviour
     //Repair Scripts
     public List<RepairStructure> repairScripts = new List<RepairStructure>();
 
+    [HideInInspector]
+    public List<NPCFollowTargetInput> NPCFollowTargetInputs = new List<NPCFollowTargetInput>();
+
     Queue<GameObject> ObjectsToDestroy = new Queue<GameObject>();
     bool isDeleting;
 
@@ -80,6 +83,9 @@ public class SaveLoadManager : MonoBehaviour
         {
             reapairScript.Initalize();
         }
+
+        NPCFollowTargetInputs = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+        .OfType<NPCFollowTargetInput>().ToList();
 
         int count = saveables.OfType<LoadIfFlag>().Count();
         Debug.Log($"LoadIfFlag saves was {count}");
@@ -315,6 +321,18 @@ public class SaveLoadManager : MonoBehaviour
             repair.SetDisplay();
         }
 
+        //NPCFollowCheckForTriggers
+        foreach(var NPCFollow in NPCFollowTargetInputs)
+        {
+            foreach(var savedCheckForTrigger in saveFileStruct.NPC_check_for_triggers)
+            {
+                if(NPCFollow.Get_Unique_ID == savedCheckForTrigger.Key)
+                {
+                    NPCFollow.checkingForTriggers = savedCheckForTrigger.Value;
+                }
+            }
+        }
+
         OnSaveLoaded?.Invoke(saveFileStruct);
         Debug.Log("Loaded save file");
         StartCoroutine(SetCanSaveAfterDelay(1));
@@ -482,6 +500,12 @@ public class SaveLoadManager : MonoBehaviour
             saveFile.repair_script_saved.Add(new SaveableRepairInfo(repair.unique_id,repair.CInteract,added_items));
         }
 
+        //NPCFollowTargetCheckForTriggers
+        foreach(var NPCFollow in NPCFollowTargetInputs)
+        {
+            saveFile.NPC_check_for_triggers.Add(NPCFollow.Get_Unique_ID, NPCFollow.checkingForTriggers);
+        }
+
         string json = JsonConvert.SerializeObject(saveFile, Formatting.Indented); // true = pretty print
         File.WriteAllText(SaveFile, json);
         Debug.Log("Saved settings to " + SaveFile);
@@ -546,6 +570,7 @@ public class SaveFileStruct
         unlocked_recipes = new List<string>();
         crafted_items = new Dictionary<string, int>();
         repair_script_saved = new List<SaveableRepairInfo>();
+        NPC_check_for_triggers = new Dictionary<int, bool>();
     }
 
     public string file_name;
@@ -596,6 +621,9 @@ public class SaveFileStruct
 
     //Repair Scripts
     public List<SaveableRepairInfo> repair_script_saved;
+
+    //NPCFollowTargetInputCheckingForTriggers
+    public Dictionary<int,bool> NPC_check_for_triggers;
 
 
 }

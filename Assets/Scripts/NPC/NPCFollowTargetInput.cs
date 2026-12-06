@@ -32,7 +32,7 @@ public class NPCFollowTargetInput : MonoBehaviour, ICharacterInput,ISaveable
     public bool SkipTriggerChecks;
 
     bool canJump = true;
-    bool checkingForTriggers = true;
+    public bool checkingForTriggers = true;
 
     [SerializeField] int unique_id;
     public int Get_Unique_ID { get => unique_id; set => unique_id = value;}
