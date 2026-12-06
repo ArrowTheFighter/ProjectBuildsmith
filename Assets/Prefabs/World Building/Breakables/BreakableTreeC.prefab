@@ -107,6 +107,10 @@ MonoBehaviour:
   - itemID: wood
     itemDropLow: 1
     ItemDropHigh: 3
+  SpecialLoot:
+  - itemID: wood
+    itemDropLow: 1
+    ItemDropHigh: 3
   TakeDamageSoundEffects:
   - AudioID: TreeTakeDamage1
     audioClip: {fileID: 8300000, guid: 577d9377685bc284eafcc7f0b2767a8a, type: 3}
@@ -120,6 +124,7 @@ MonoBehaviour:
   destroyedSoundFXVolume: 0.05
   destroyedSoundFXPitch: 1.1
   AttackTypes: 0100000002000000
+  SpecialDropAttackTypes: 05000000
   onHitTweenDuration: 0.075
   OnHitTweenEase: 22
   onHitTweenAmount: 0.95

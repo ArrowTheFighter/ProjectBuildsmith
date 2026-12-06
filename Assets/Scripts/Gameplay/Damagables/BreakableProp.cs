@@ -15,12 +15,15 @@ public class BreakableProps : MonoBehaviour, IDamagable, ISaveable
     public GameObject DestoryedParticle;
     public Vector3 DestroyedParticleOffset;
     public LootTable[] Loot;
+    public LootTable[] SpecialLoot;
     [Header("Audio")]
     public AudioCollection[] TakeDamageSoundEffects;
     public AudioClip destroyedSoundFX;
     public float destroyedSoundFXVolume;
     public float destroyedSoundFXPitch;
     public AttackType[] AttackTypes;
+    public AttackType[] SpecialDropAttackTypes;
+    bool dropSpecialLoot;
 
     [Header("Scale on hit")]
     public float onHitTweenDuration = 0.075f;
@@ -61,6 +64,11 @@ public class BreakableProps : MonoBehaviour, IDamagable, ISaveable
         Health -= amount;
         ScriptRefrenceSingleton.instance.soundFXManager.PlayRandomSoundCollection(transform, TakeDamageSoundEffects);
 
+        if(hasSpecialAttackType(attackTypes))
+        {
+            dropSpecialLoot = true;
+        }
+
         transform.DOScale(startScale * onHitTweenAmount, onHitTweenDuration).SetEase(OnHitTweenEase).SetLoops(2,LoopType.Yoyo);
         if (Health <= 0)
         {
@@ -85,6 +93,16 @@ public class BreakableProps : MonoBehaviour, IDamagable, ISaveable
         }
         return false;
      }
+
+    bool hasSpecialAttackType(AttackType[] specialAttackTypes)
+    {
+        if (SpecialDropAttackTypes.Length <= 0) return true;
+        foreach (AttackType type in specialAttackTypes)
+        {
+            if (SpecialDropAttackTypes.Contains(type)) return true;
+        }
+        return false;
+    }
 
     public void Die()
     {
@@ -112,8 +130,32 @@ public class BreakableProps : MonoBehaviour, IDamagable, ISaveable
 
                 itemDropped.transform.eulerAngles = new Vector3(itemDropped.transform.eulerAngles.x, UnityEngine.Random.Range(0f,360f), itemDropped.transform.eulerAngles.z);
             }
-
         }
+
+        if(dropSpecialLoot)
+        {
+            foreach (LootTable lootTable in SpecialLoot)
+            {
+                int amount = lootTable.GetRandomDropAmount();
+                ItemData itemData = ScriptRefrenceSingleton.instance.gameplayUtils.GetItemDataByID(lootTable.itemID);
+                if (amount == 0) continue;
+                for (int i = 0; i < amount; i++)
+                {
+                    GameObject itemDropped = Instantiate(itemData.item_pickup_object, transform.position + Vector3.up, Quaternion.identity);
+                    ItemPickup itemPickup = itemDropped.GetComponent<ItemPickup>();
+
+                    itemPickup.amount = 1;
+                    itemPickup.respawn_time = -1;
+                    Rigidbody rigidbody = itemDropped.GetComponent<Rigidbody>();
+                    rigidbody.useGravity = true;
+                    Vector3 horDir = new Vector3(UnityEngine.Random.Range(-1f, 1f), 0, UnityEngine.Random.Range(-1f, 1f)).normalized;
+                    rigidbody.AddForce((horDir + Vector3.up) * ItemDropForce * UnityEngine.Random.Range(1f, 1.25f), ForceMode.Impulse);
+
+                    itemDropped.transform.eulerAngles = new Vector3(itemDropped.transform.eulerAngles.x, UnityEngine.Random.Range(0f, 360f), itemDropped.transform.eulerAngles.z);
+                }
+            }
+        }
+
         if (DestoryedParticle != null)
         {
             Instantiate(DestoryedParticle, transform.position + DestroyedParticleOffset, Quaternion.identity);
