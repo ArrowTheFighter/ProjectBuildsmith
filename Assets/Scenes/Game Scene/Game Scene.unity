@@ -225650,6 +225650,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 481
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -456306,6 +456310,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 484
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -551297,6 +551305,7 @@ Transform:
   - {fileID: 500348669}
   - {fileID: 1742455111}
   - {fileID: 2139985841}
+  - {fileID: 841519243}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &635076081
@@ -576689,6 +576698,10 @@ PrefabInstance:
     - target: {fileID: 2102882269352725651, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 483
       objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
@@ -722941,6 +722954,120 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1438149903995147372, guid: 661270129a282a04b9622fb10801549e, type: 3}
   m_PrefabInstance: {fileID: 841494500}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &841519242
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 841519243}
+  - component: {fileID: 841519246}
+  - component: {fileID: 841519245}
+  - component: {fileID: 841519244}
+  m_Layer: 2
+  m_Name: ForceRoseToMove
+  m_TagString: Untagged
+  m_Icon: {fileID: 419385456094870383, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &841519243
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841519242}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.022397244, z: -0, w: 0.9997492}
+  m_LocalPosition: {x: 19.44, y: -4.385483, z: 107.84}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 635044425}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &841519244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841519242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 546bf51acb4e70146a970cda5a793714, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveEnabledState
+  SaveWhenActive: 0
+  OnlyCheckSelfActive: 0
+  unique_id: 1183
+--- !u!114 &841519245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841519242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dae9844152bb1b42a30185a079af54f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnterAreaTrigger
+  Enabled: 1
+  playerLayerMask:
+    serializedVersion: 2
+    m_Bits: 256
+  use_once: 1
+  OnEnterCall:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 402185524}
+        m_TargetAssemblyTypeName: NPCFollowTargetInput, Assembly-CSharp
+        m_MethodName: SetIsMoving
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 402185524}
+        m_TargetAssemblyTypeName: NPCFollowTargetInput, Assembly-CSharp
+        m_MethodName: SetTargetTransform
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1884702709}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Transform, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+--- !u!135 &841519246
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841519242}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 14.56
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &841556556 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7827798135033369688, guid: 3a47cff2d22b9e040ad34861c883d7ba, type: 3}
@@ -759927,6 +760054,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 477
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -775035,6 +775166,10 @@ PrefabInstance:
     - target: {fileID: 2102882269352725651, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 480
       objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
@@ -900641,6 +900776,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 475
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -902935,6 +903074,10 @@ PrefabInstance:
     - target: {fileID: 2102882269352725651, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 476
       objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
@@ -1388270,6 +1388413,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 482
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -1497354,6 +1497501,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 479
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -1602199,6 +1602350,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2658005218790375158, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
+      propertyPath: pickup_id
+      value: 478
+      objectReference: {fileID: 0}
     - target: {fileID: 7622291875105182048, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
       propertyPath: m_Name
       value: Coin_Pickup
@@ -1607042,6 +1607197,7 @@ GameObject:
   - component: {fileID: 1884702712}
   - component: {fileID: 1884702711}
   - component: {fileID: 1884702710}
+  - component: {fileID: 1884702714}
   m_Layer: 2
   m_Name: NPCMoveTargetTrigger (55)
   m_TagString: Untagged
@@ -1607110,7 +1607266,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   OnlyForNPC: 1
   OnlyForPlayer: 0
-  OnlyOnce: 1
+  OnlyOnce: 0
   RotateTarget: 1
   ObjectToMove: {fileID: 1698027106}
   NewPos: {fileID: 1687780371}
@@ -1607118,7 +1607274,19 @@ MonoBehaviour:
   ReparentObject: 0
   ActivateEvent:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1884702714}
+        m_TargetAssemblyTypeName: EnableObject, Assembly-CSharp
+        m_MethodName: Disbale_Objects
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!65 &1884702713
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1607140,6 +1607308,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4, y: 4, z: 4}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1884702714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884702708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b95dd20bc955f604b8cf7c5092dc8d0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnableObject
+  Objects_To_enable: []
+  Objects_To_disbale:
+  - {fileID: 841519242}
 --- !u!1001 &1884765377
 PrefabInstance:
   m_ObjectHideFlags: 0
