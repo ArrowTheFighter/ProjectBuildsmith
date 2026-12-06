@@ -164671,6 +164671,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: inventorySlot.inventorySlotComponent
       value: 
       objectReference: {fileID: 184631648}
@@ -328596,6 +328600,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: inventorySlot.inventorySlotComponent
       value: 
       objectReference: {fileID: 368978396}
@@ -343496,6 +343504,10 @@ PrefabInstance:
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: SlotID
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: inventorySlot.inventorySlotComponent
@@ -422399,6 +422411,54 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7826854296773950153, guid: e77fe1a47ee41ec40937ccf54d6fb1a3, type: 3}
   m_PrefabInstance: {fileID: 485176794}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &485548671
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 485548672}
+  - component: {fileID: 485548673}
+  m_Layer: 0
+  m_Name: CollectBoomerangAchievement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &485548672
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485548671}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1819262758}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &485548673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485548671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e89d360449e08c540b186af0b3a2a4af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectEnoughItemsAchievement
+  achievementID: TheCrystalCavesComplete
+  requirements:
+  - item_id: boomerang
+    item_amount: 1
 --- !u!1001 &485564034
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -697441,6 +697501,10 @@ PrefabInstance:
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: SlotID
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: inventorySlot.inventorySlotComponent
@@ -1072245,6 +1072309,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: inventorySlot.inventorySlotComponent
       value: 
       objectReference: {fileID: 1245154919}
@@ -1229451,6 +1229519,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2102882269352725651, guid: 0a4841696c183504dbedc083c9f36148, type: 3}
   m_PrefabInstance: {fileID: 1437501226}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1437537562
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1437537563}
+  - component: {fileID: 1437537564}
+  m_Layer: 0
+  m_Name: CollectAllGemsAchievement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1437537563
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437537562}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1819262758}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1437537564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437537562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e89d360449e08c540b186af0b3a2a4af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectEnoughItemsAchievement
+  achievementID: CollectAllGems
+  requirements:
+  - item_id: gem_red
+    item_amount: 10
+  - item_id: gem_blue
+    item_amount: 10
+  - item_id: gem_yellow
+    item_amount: 10
 --- !u!1001 &1437550844
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1508075,7 +1508195,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 149188014044986902, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 251095649415509468, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_Name
@@ -1508104,6 +1508224,10 @@ PrefabInstance:
     - target: {fileID: 437974083079215448, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -32
+      objectReference: {fileID: 0}
+    - target: {fileID: 574476076856121315, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 579249563554915231, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_Navigation.m_Mode
@@ -1509124,6 +1509248,10 @@ PrefabInstance:
       propertyPath: m_spriteAsset
       value: 
       objectReference: {fileID: 11400000, guid: 0ce80282211d04644a31c79590fc980a, type: 2}
+    - target: {fileID: 5898193384739416581, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6000360081867839891, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_text
       value: Main Menu
@@ -1509351,6 +1509479,10 @@ PrefabInstance:
     - target: {fileID: 7842599079181749286, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -30.6137
+      objectReference: {fileID: 0}
+    - target: {fileID: 7890632812975537074, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7946780935696543912, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_Interactable
@@ -1554951,7 +1555083,9 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1437537563}
+  - {fileID: 485548672}
   m_Father: {fileID: 458113342}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1819262759
@@ -1563543,6 +1563677,10 @@ PrefabInstance:
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: SlotID
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: returnToInventoryOnInvetoryClosed
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8171412174688340532, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: inventorySlot.inventorySlotComponent
