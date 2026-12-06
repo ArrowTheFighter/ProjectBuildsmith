@@ -129805,6 +129805,18 @@ PrefabInstance:
       propertyPath: safeLayers.m_Bits
       value: 65
       objectReference: {fileID: 0}
+    - target: {fileID: 5709787554598308010, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: spawnPos
+      value: 
+      objectReference: {fileID: 325257069182012652}
+    - target: {fileID: 5709787554598308010, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: ParticleSpawnSoundFX.Array.data[0].audioClipVolume
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5709787554598308010, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: ParticleSpawnSoundFX.Array.data[1].audioClipVolume
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 5861555960997233623, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.0567894
@@ -130534,10 +130546,7 @@ PrefabInstance:
       addedObject: {fileID: 276489969}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1238628717172905486, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
-      insertIndex: 7
-      addedObject: {fileID: 1379781300}
-    - targetCorrespondingSourceObject: {fileID: 1238628717172905486, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
-      insertIndex: 16
+      insertIndex: 15
       addedObject: {fileID: 1379781263}
     - targetCorrespondingSourceObject: {fileID: 1238628717172905486, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       insertIndex: -1
@@ -1191999,31 +1192008,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e19501b86cfd1e040bd2045bcc41e909, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &1379781300
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 20878188}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 110fdff9ed8736245871a64937a90d01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  material: {fileID: 2003251204406971478, guid: d1b83c9d06d932148a0f1cfcafee025f, type: 3}
-  particlePrefab: {fileID: 1521971187638717275, guid: 92406ac30eea6c04eb3de07197b0df52, type: 3}
-  spawnPos: {fileID: 325257069182012652}
-  ParticleSpawnSoundFX:
-  - AudioID: 
-    audioClip: {fileID: 8300000, guid: bea59c089390ce54c98bf71ab60322ca, type: 3}
-    audioClipVolume: 0.4
-    audioClipPitch: 1
-  - AudioID: 
-    audioClip: {fileID: 8300000, guid: 37df4af2b924eb44eb595ada8ff9b863, type: 3}
-    audioClipVolume: 0.5
-    audioClipPitch: 1
-  spawnedParticles: 0
 --- !u!114 &1379781312 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5595006324385926630, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
