@@ -5040,7 +5040,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &101776793752454093
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5059,6 +5059,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -5080,9 +5082,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -5114,7 +5118,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1 &2923118051204515375
 GameObject:
   m_ObjectHideFlags: 0
@@ -5246,7 +5249,12 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  OnLoadSkipEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  EnableOnLoad: 0
   unique_id: 0
+  LoadPriority: 0
   ParticleForceField: {fileID: 7330541605280523989}
   ParticleKillTrigger: {fileID: 2257611915018998111}
   starParticle: {fileID: 5278782027941976318}
@@ -5254,11 +5262,11 @@ MonoBehaviour:
   StarParticleAudio:
   - AudioID: 
     audioClip: {fileID: 8300000, guid: 1353c79baac42854cb5a9b6799ab2c42, type: 3}
-    audioClipVolume: 0.4
+    audioClipVolume: 0.2
     audioClipPitch: 1
   - AudioID: 
     audioClip: {fileID: 8300000, guid: e92e2c5929ea4d442917b6b08ede9d34, type: 3}
-    audioClipVolume: 0.5
+    audioClipVolume: 0.3
     audioClipPitch: 1
 --- !u!135 &5801764530001404078
 SphereCollider:
