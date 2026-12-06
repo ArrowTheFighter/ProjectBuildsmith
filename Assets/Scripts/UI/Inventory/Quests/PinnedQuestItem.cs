@@ -31,16 +31,42 @@ public class PinnedQuestItem : MonoBehaviour
         {
             // QuestObjectivesTextBox.text += GetObjectiveText(questData.questObjectives[i]);
             // QuestObjectivesTextBox.text += "\n";
-            if (questData.questObjectives[i].StopAtThisObjective && !questData.questObjectives[i].ObjectiveComplete())
+            if (questData.questObjectives[i].StopAtThisObjective)
             {
+                
+                bool AllObjectivesInCollectionComplete = true;
                 foreach (QuestObjective questObjective in questData.questObjectives)
                 {
                     if (questObjective.ObjectiveIDCollection == questData.questObjectives[i].ObjectiveIDCollection)
                     {
-                        questsToShow.Add(questObjective);
+                        if(!questObjective.ObjectiveComplete())
+                        {
+                            AllObjectivesInCollectionComplete = false;
+                        }
                     }
                 }
-                break;
+                if(!AllObjectivesInCollectionComplete)
+                {
+                    foreach (QuestObjective questObjective in questData.questObjectives)
+                    {
+                        if (questObjective.ObjectiveIDCollection == questData.questObjectives[i].ObjectiveIDCollection)
+                        {
+                            questsToShow.Add(questObjective);
+                            
+                        }
+                    }
+                    break;
+                }
+               
+                
+                // foreach (QuestObjective questObjective in questData.questObjectives)
+                // {
+                //     if (questObjective.ObjectiveIDCollection == questData.questObjectives[i].ObjectiveIDCollection)
+                //     {
+                //         questsToShow.Add(questObjective);
+                //     }
+                // }
+                // break;
             }
         }
         bool allQuestsInCollectionComplete = true;
