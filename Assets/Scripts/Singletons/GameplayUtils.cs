@@ -570,7 +570,7 @@ public class GameplayUtils : MonoBehaviour
         can_use_dialog = can_use;
     }
 
-    public void OpenDemoEndScreen()
+    public void OpenEndScreen()
     {
         PauseMenuIsOpen = true;
         EndScreenUI.SetActive(true);
