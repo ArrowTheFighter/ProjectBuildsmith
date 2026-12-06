@@ -57,7 +57,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
             inventorySlot.inventorySlotComponent = this;
         }
         //ScriptRefrenceSingleton.instance.gameplayUtils.inventoryManager.OnInventoryClosed += UnsubscribeFromItemPopups;
-        SelectionWatcher.OnSelectionChanged += HandleSelectionChange;
+        
     }
 
     void TryReturnSlotToInventory()
@@ -69,6 +69,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
         RemoveItemFromSlot(false);
     }
 
+
     void OnDisable()
     {
         SelectionWatcher.OnSelectionChanged -= HandleSelectionChange;
@@ -76,6 +77,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
 
     void OnEnable()
     {
+        SelectionWatcher.OnSelectionChanged += HandleSelectionChange;
         Invoke(nameof(BindInputs), 0f); // Schedules after this frame
     }
 

@@ -33,7 +33,6 @@ public class MoveObjectTrigger : MonoBehaviour
         }
         else
         {
-            Debug.Log($"Activating move Object trigger for {other.gameObject.name}",other.gameObject);
             if (other.GetComponent<CharacterMovement>() != null)
             {
                 if (OnlyOnce && activated) return;
