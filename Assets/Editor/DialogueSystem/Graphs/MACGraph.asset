@@ -27,7 +27,7 @@ MonoBehaviour:
         mscorlib
     - Name: 
       Entry: 12
-      Data: 19
+      Data: 20
     - Name: 
       Entry: 7
       Data: 1|DS.Data.Save.DSNodeSaveData, Assembly-CSharp-Editor
@@ -886,7 +886,7 @@ MonoBehaviour:
       Data: 3d76a1c6-142e-45e5-8229-8839e9f8b436
     - Name: <Name>k__BackingField
       Entry: 1
-      Data: MAC1
+      Data: MAC1Memory
     - Name: <Text>k__BackingField
       Entry: 1
       Data: '<i>Bzzzt...</i> Artifact two... acquired... '
@@ -1193,8 +1193,8 @@ MonoBehaviour:
       Entry: 6
       Data: 
     - Name: <NodeID>k__BackingField
-      Entry: 6
-      Data: 
+      Entry: 1
+      Data: 14d20a17-6a0a-468a-b887-8e8dd7775813
     - Name: 
       Entry: 8
       Data: 
@@ -1369,6 +1369,76 @@ MonoBehaviour:
       Entry: 8
       Data: 
     - Name: 
+      Entry: 7
+      Data: 58|DSCloseDialogSaveData, Assembly-CSharp-Editor
+    - Name: <ID>k__BackingField
+      Entry: 1
+      Data: 14d20a17-6a0a-468a-b887-8e8dd7775813
+    - Name: <Name>k__BackingField
+      Entry: 1
+      Data: CloseDialog
+    - Name: <Text>k__BackingField
+      Entry: 1
+      Data: Dialogue text.
+    - Name: <LocalizedKey>k__BackingField
+      Entry: 6
+      Data: 
+    - Name: <Choices>k__BackingField
+      Entry: 7
+      Data: 59|System.Collections.Generic.List`1[[DS.Data.Save.DSChoiceSaveData,
+        Assembly-CSharp-Editor]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 1
+    - Name: 
+      Entry: 7
+      Data: 60|DS.Data.Save.DSChoiceSaveData, Assembly-CSharp-Editor
+    - Name: <Text>k__BackingField
+      Entry: 1
+      Data: Output
+    - Name: LocalizeKey
+      Entry: 6
+      Data: 
+    - Name: OutputID
+      Entry: 6
+      Data: 
+    - Name: <NodeID>k__BackingField
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: <GroupID>k__BackingField
+      Entry: 1
+      Data: 2bb30b90-9897-460b-a63b-bacfd90aefd2
+    - Name: <DialogueType>k__BackingField
+      Entry: 3
+      Data: 4
+    - Name: <Position>k__BackingField
+      Entry: 7
+      Data: UnityEngine.Vector2, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 1632
+    - Name: 
+      Entry: 4
+      Data: -308
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: CloseDialog
+      Entry: 5
+      Data: false
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
       Entry: 13
       Data: 
     - Name: 
@@ -1378,13 +1448,13 @@ MonoBehaviour:
   <Groups>k__BackingField:
   - <ID>k__BackingField: 3a2d29db-8f69-43d1-ae2b-2b59c9b371f5
     <Name>k__BackingField: ForceDialog1
-    <Position>k__BackingField: {x: 597.0003, y: 243}
+    <Position>k__BackingField: {x: 597, y: 243}
   - <ID>k__BackingField: 961c66d0-baed-494d-b53c-0eed0ae123e7
     <Name>k__BackingField: ForceDialogFinalFight
-    <Position>k__BackingField: {x: 604.00024, y: -930}
+    <Position>k__BackingField: {x: 604, y: -930}
   - <ID>k__BackingField: 2bb30b90-9897-460b-a63b-bacfd90aefd2
     <Name>k__BackingField: ForceDialogSecondArtifact
-    <Position>k__BackingField: {x: 597.0003, y: -367.0002}
+    <Position>k__BackingField: {x: 597, y: -367}
   - <ID>k__BackingField: 8a322474-7493-47e9-ac74-cf42f3dddf60
     <Name>k__BackingField: ForceDialogFinalRepair
     <Position>k__BackingField: {x: 604, y: -1441}
@@ -1414,9 +1484,10 @@ MonoBehaviour:
       - CloseDialog
     - Key: ForceDialogSecondArtifact
       Value:
-      - MAC1
+      - MAC1Memory
       - MAC3
       - MAC2
+      - CloseDialog
     - Key: ForceDialogFinalRepair
       Value:
       - MAC1
