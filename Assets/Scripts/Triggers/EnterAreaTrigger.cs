@@ -16,6 +16,7 @@ public class EnterAreaTrigger : MonoBehaviour
         if (used) return;
         if ((playerLayerMask.value & (1 << other.gameObject.layer)) != 0)
         {
+            Debug.Log($"EnterAreaTrigger {gameObject.name} called from object: {other.gameObject.name}",other.gameObject);
             OnEnterCall?.Invoke();
             if(use_once) used = true;
         }    
