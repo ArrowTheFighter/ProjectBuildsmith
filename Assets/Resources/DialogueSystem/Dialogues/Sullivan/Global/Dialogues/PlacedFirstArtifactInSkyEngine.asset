@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a24acc19b71f4c4b99f6ab09172d3bd, type: 3}
+  m_Name: PlacedFirstArtifactInSkyEngine
+  m_EditorClassIdentifier: Assembly-CSharp::DS.ScriptableObjects.DSRequireFlagSO
+  <DialogueName>k__BackingField: PlacedFirstArtifactInSkyEngine
+  <Text>k__BackingField: Dialogue text.
+  <Choices>k__BackingField:
+  - <Text>k__BackingField: Flag is true
+    LocalizeKey: 
+    OutputID: IsTrue
+    <NextDialogue>k__BackingField: {fileID: 11400000, guid: e7d13126aa7e0fc46ab14bfd55bbae6d, type: 2}
+  - <Text>k__BackingField: Flag is false
+    LocalizeKey: 
+    OutputID: IsFalse
+    <NextDialogue>k__BackingField: {fileID: 11400000, guid: 70a36c3cf13c51642abf8c94d5ba448d, type: 2}
+  <DialogueType>k__BackingField: 5
+  <IsStartingDialogue>k__BackingField: 0
+  <FlagID>k__BackingField: PlacedFirstArtifactInSkyEngine
+  IsTrue: 1
