@@ -894,7 +894,7 @@ public class CharacterMovement : MonoBehaviour, IPlatformPassenger
         // reset y velocity
         rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
         float platformUpDelta = platformDelta.y;
-        if(printStrings) print($"Platform up delta was {platformUpDelta}");
+        // if(printStrings) print($"Platform up delta was {platformUpDelta}");
         rb.AddForce(transform.up * jumpForce + Vector3.up * platformUpDelta, ForceMode.Impulse);
         if (gameObject.tag == "Player") // So only the player makes jump sounds, and to prevent Rose from making manly grunts
         {

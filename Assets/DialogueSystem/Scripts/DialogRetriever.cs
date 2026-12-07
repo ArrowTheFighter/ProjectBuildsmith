@@ -222,7 +222,6 @@ public class DialogRetriever : MonoBehaviour
     public static bool Choice_is_valid(ScriptableObject choice, DialogWorker dialogWorker)
     {
         if (choice == null) return false;
-        print("checking if choice is valid");
         ScriptableObject currentChoice = choice;
         for (int i = 0; i < 1000; i++)
         {
@@ -308,7 +307,6 @@ public class DialogRetriever : MonoBehaviour
                             print("couldn't find a connection from the current node");
                             return false;
                         }
-                        print(listed_choice.NextDialogue);
                         currentChoice = listed_choice.NextDialogue;
                         break;
                     }

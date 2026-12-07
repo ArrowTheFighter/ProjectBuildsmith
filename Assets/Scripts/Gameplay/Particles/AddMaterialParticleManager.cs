@@ -23,7 +23,7 @@ public class AddMaterialParticleManager : MonoBehaviour
 
         if (spawnedParticle.TryGetComponent(out ParticleKillOnEnterTrigger component))
         {
-            print(collider);
+            //print(collider);
             component.LaunchParticle(meshObj, collider, _mat);
             component.OnParticleEnter += repairStructure.SpawnStartParticle;
             component.OnParticleEnter += ParticleDied;

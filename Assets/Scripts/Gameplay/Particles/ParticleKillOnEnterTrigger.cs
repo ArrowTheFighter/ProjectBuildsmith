@@ -56,7 +56,7 @@ public class ParticleKillOnEnterTrigger : MonoBehaviour
         if (material != null)
             psRenderer.material = material;
 
-        print($"Spawning item added particle: {meshFilter.sharedMesh} - {meshRenderer.sharedMaterial}");
+        //print($"Spawning item added particle: {meshFilter.sharedMesh} - {meshRenderer.sharedMaterial}");
         // Optionally set the trigger collider
         if (collider != null)
         {

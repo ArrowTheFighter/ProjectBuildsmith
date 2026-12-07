@@ -276,7 +276,6 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
         particleKillOnEnterTrigger.OnParticleEnter -= SpawnStartParticle;
         currentItemParticles--;
         if (starParticle == null) return;
-        print(position);
         starParticle.transform.position = position;
         starParticle.Play();
         SpawnedStar?.Invoke();
