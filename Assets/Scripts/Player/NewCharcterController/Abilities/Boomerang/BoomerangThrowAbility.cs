@@ -31,6 +31,7 @@ public class BoomerangThrowAbility : PlayerAbility
 
         if (!IsThrowing)
         {
+            if(Camera.main == null || Camera.main.transform == null) return;
             Vector3 checkDir = Camera.main.transform.forward;
             RaycastHit[] TargetCheck = Physics.SphereCastAll(transform.position, radiusCheck, checkDir, maxDistance, targetableLayers);
             if (TargetCheck.Length > 0)

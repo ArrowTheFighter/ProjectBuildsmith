@@ -59,15 +59,17 @@ public class MovingPlatformChild : MonoBehaviour, IMoveingPlatform
     void UnsubscribeFromPlatformEvents()
     {
         ScriptRefrenceSingleton.instance.gameplayUtils.OnStartMoveToMainMenu -= UnsubscribeFromPlatformEvents;
-        foreach(var componenet in ParentTransform.gameObject.GetComponents<MonoBehaviour>())
+        if(ParentTransform != null && ParentTransform.gameObject != null)
         {
-            if(componenet is IMoveingPlatform moveingPlatform)
+            foreach (var componenet in ParentTransform.gameObject.GetComponents<MonoBehaviour>())
             {
-                
-                moveingPlatform.OnBeforePlatformMove -= SendBeforeMoveEvent;
+                if (componenet is IMoveingPlatform moveingPlatform)
+                {
+
+                    moveingPlatform.OnBeforePlatformMove -= SendBeforeMoveEvent;
+                }
             }
         }
-        
     }
 
     void SendBeforeMoveEvent()
