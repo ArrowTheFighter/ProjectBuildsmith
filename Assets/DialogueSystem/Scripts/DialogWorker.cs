@@ -7,7 +7,7 @@ using UnityEngine.UI;
 using Unity.Cinemachine;
 using System.Collections.Generic;
 using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
+using DG.Tweening;
 
 public class DialogWorker : MonoBehaviour, IInteractable
 {
@@ -142,6 +142,16 @@ public class DialogWorker : MonoBehaviour, IInteractable
                     Vector3 dirToPlayer = playerPos - transform.position;
                     characterMovement.ManualTurn(dirToPlayer.normalized, 0.25f);
                 }
+                else
+                {
+                    Vector3 playerPos = ScriptRefrenceSingleton.instance.gameplayUtils.PlayerTransform.position;
+                    playerPos.y = transform.position.y;
+                    Vector3 dirToPlayer = playerPos - transform.position;
+
+                    Quaternion forwardTarget = Quaternion.LookRotation(dirToPlayer, Vector3.up);
+                    transform.DORotate(forwardTarget.eulerAngles, .5f, RotateMode.Fast);
+
+                }
             }
         }
         else if (isActive && !active)
@@ -177,6 +187,13 @@ public class DialogWorker : MonoBehaviour, IInteractable
         if (TryGetComponent(out CharacterMovement component) && component.isActiveAndEnabled)
         {
             component.playerAnimationController.animator.SetBool("Talking", active);
+        }
+        else
+        {
+            if(GetComponentInChildren<Animator>() != null)
+            {
+                GetComponentInChildren<Animator>().SetBool("Talking", active);
+            }    
         }
         isActive = active;
     }
