@@ -39,8 +39,9 @@ public class MushroomEnemy : EnemyBase, IDamagable
         OnPlayerFound += PlayerFound;
     }
 
-    void OnEnable()
+    public override void OnEnable()
     {
+        base.OnEnable();
         PlayerTransform = null;
         StartCoroutine(CheckForPlayerRoutine());
     }
