@@ -39,6 +39,9 @@ public class MainMenuManager : MonoBehaviour
     public GameObject CreditsPanel;
     public GameObject creditsBackButton;
 
+    [Header("BuildNum")]
+    public GameObject BuildNumObject;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -60,7 +63,7 @@ public class MainMenuManager : MonoBehaviour
         MainMenuCam.SetActive(false);
         MainMenuContents.GetComponent<CanvasGroup>().alpha = 0;
         LoadGamePanel.GetComponent<CanvasGroup>().alpha = 0;
-
+        BuildNumObject.SetActive(false);
     }
 
     public void HideMainMenuCanvas()

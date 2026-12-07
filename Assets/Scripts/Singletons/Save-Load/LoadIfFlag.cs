@@ -39,7 +39,7 @@ public class LoadIfFlag : MonoBehaviour, ISaveable
         {
             if (FlagManager.Get_Flag_Value(flagRules[i].Flag) == flagRules[i].CheckIfTrue)
             {
-                Debug.Log($"Loading event because flag {flagRules[i].Flag} was true", gameObject);
+                //Debug.Log($"Loading event because flag {flagRules[i].Flag} was true", gameObject);
                 flagRules[i].FlagUnitEvent?.Invoke();
                 return;
             }
