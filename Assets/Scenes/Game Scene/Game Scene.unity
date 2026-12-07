@@ -307862,7 +307862,7 @@ MonoBehaviour:
   show_notification: 1
   isSpecialItem: 0
   cantPickupDelay: 0.5
-  respawn_time: 120
+  respawn_time: -1
   despawn_time: -1
   layersToIgnore:
     serializedVersion: 2
@@ -673122,7 +673122,7 @@ MonoBehaviour:
   show_notification: 1
   isSpecialItem: 0
   cantPickupDelay: 0.5
-  respawn_time: 120
+  respawn_time: -1
   despawn_time: -1
   layersToIgnore:
     serializedVersion: 2
@@ -975665,7 +975665,7 @@ MonoBehaviour:
   show_notification: 1
   isSpecialItem: 0
   cantPickupDelay: 0.5
-  respawn_time: 120
+  respawn_time: -1
   despawn_time: -1
   layersToIgnore:
     serializedVersion: 2
@@ -1066810,6 +1066810,7 @@ GameObject:
   - component: {fileID: 1232137618}
   - component: {fileID: 1232137620}
   - component: {fileID: 1232137619}
+  - component: {fileID: 1232137621}
   m_Layer: 0
   m_Name: building_lumbermill_crane_arm (1)
   m_TagString: Untagged
@@ -1066888,6 +1066889,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1232137617}
+  m_Mesh: {fileID: 3420845474427832165, guid: a53d579b541b32e4bbfa080ce5b3f466, type: 3}
+--- !u!64 &1232137621
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1232137617}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 3420845474427832165, guid: a53d579b541b32e4bbfa080ce5b3f466, type: 3}
 --- !u!4 &1232148240 stripped
 Transform:
