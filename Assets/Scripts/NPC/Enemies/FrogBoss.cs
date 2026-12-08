@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class FrogBoss : MonoBehaviour,IDamagable
 {
@@ -49,6 +50,7 @@ public class FrogBoss : MonoBehaviour,IDamagable
 
     [Header("Flag Set On Killed")]
     [SerializeField] string OnKilledFlagSet;
+    [SerializeField] UnityEvent OnDeathUnityEvent;
 
     enum jumpingState
     {
@@ -382,6 +384,8 @@ public class FrogBoss : MonoBehaviour,IDamagable
         Instantiate(deathParticlePrefab,transform.position,Quaternion.identity); 
 
         FlagManager.Set_Flag(OnKilledFlagSet);
+
+        OnDeathUnityEvent?.Invoke();
 
         gameObject.SetActive(false);
     }
