@@ -5,7 +5,7 @@ public class SpecialItemPickup : ItemPickup
 {
     public int pickup_id;
 
-    void Start()
+    public void Initalize()
     {
         ScriptRefrenceSingleton.instance.saveLoadManager.OnSaveLoaded += SaveFileLoaded;
     }

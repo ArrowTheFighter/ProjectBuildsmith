@@ -88,7 +88,15 @@ public class SaveLoadManager : MonoBehaviour
         .OfType<NPCFollowTargetInput>().ToList();
 
         int count = saveables.OfType<LoadIfFlag>().Count();
-        Debug.Log($"LoadIfFlag saves was {count}");
+        //Debug.Log($"LoadIfFlag saves was {count}");
+
+        SpecialItemPickup[] specialItemPickups = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+        .OfType<SpecialItemPickup>().ToArray();
+
+        foreach(var specialItem in specialItemPickups)
+        {
+            specialItem.Initalize();
+        }
     }
 
 
