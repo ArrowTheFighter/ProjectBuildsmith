@@ -45,6 +45,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 0
+        flagCompleteOverride: HenryGiantCarrotMission
         Item_ID: carrot
         Item_Amount: 50
     - rid: 398114019738124289
@@ -55,6 +56,7 @@ MonoBehaviour:
         StayCompleted: 0
         isComplete: 0
         ObjectiveIDCollection: 0
+        flagCompleteOverride: 
         flag_id: HenryGiantCarrotMission
     - rid: 398114019738124389
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
@@ -64,6 +66,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 1
+        flagCompleteOverride: 
         flag_id: HenryGoRebuildBridge
     - rid: 398114019738124390
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
@@ -73,6 +76,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 2
+        flagCompleteOverride: 
         flag_id: RebuiltCarrotBridge
     - rid: 398114019738124391
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
@@ -82,6 +86,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 0
         ObjectiveIDCollection: 3
+        flagCompleteOverride: 
         Item_ID: carrot_quest_giant
         Item_Amount: 1
     - rid: 398114019738124392
@@ -92,4 +97,5 @@ MonoBehaviour:
         StayCompleted: 0
         isComplete: 0
         ObjectiveIDCollection: 3
+        flagCompleteOverride: 
         flag_id: ReturnedHenryGiantCarrot

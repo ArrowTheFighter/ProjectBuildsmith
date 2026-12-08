@@ -44,6 +44,7 @@ MonoBehaviour:
         StayCompleted: 0
         isComplete: 0
         ObjectiveIDCollection: 0
+        flagCompleteOverride: 
         flag_id: GarricksQuestTalkedToCook
     - rid: 8806154873462325249
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
@@ -53,6 +54,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 0
         ObjectiveIDCollection: 1
+        flagCompleteOverride: GarricksQuestReturnedWithIngredients
         Item_ID: mushroom
         Item_Amount: 10
     - rid: 8806154873462325250
@@ -63,6 +65,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 0
         ObjectiveIDCollection: 1
+        flagCompleteOverride: GarricksQuestReturnedWithIngredients
         Item_ID: carrot
         Item_Amount: 5
     - rid: 8806154873462325251
@@ -73,6 +76,7 @@ MonoBehaviour:
         StayCompleted: 0
         isComplete: 0
         ObjectiveIDCollection: 1
+        flagCompleteOverride: 
         flag_id: GarricksQuestReturnedWithIngredients
     - rid: 8806154873462325252
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
@@ -82,4 +86,5 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 0
         ObjectiveIDCollection: 2
+        flagCompleteOverride: 
         flag_id: FinishedGarricksQuest

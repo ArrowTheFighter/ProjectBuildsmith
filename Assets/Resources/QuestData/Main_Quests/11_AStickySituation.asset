@@ -49,6 +49,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 0
+        flagCompleteOverride: 
         Item_ID: wood_bucket_water
         Item_Amount: 1
     - rid: 579703546138329096
@@ -59,6 +60,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 1
+        flagCompleteOverride: 
         flag_id: FreedSponglefritzFromTree
     - rid: 579703840970375168
       type: {class: ObjectiveTalkToNPCFlag, ns: , asm: Assembly-CSharp}
@@ -68,6 +70,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 2
+        flagCompleteOverride: 
         flag_id: SpongleFritzGoCollectSap
     - rid: 579703840970375169
       type: {class: ObjectiveCraftItem, ns: , asm: Assembly-CSharp}
@@ -77,6 +80,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 3
+        flagCompleteOverride: ReturnedToSponglefritzWithSap
         Item_ID: tree_tap
         Item_Amount: 4
     - rid: 579703840970375170
@@ -87,6 +91,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 3
+        flagCompleteOverride: ReturnedToSponglefritzWithSap
         Item_ID: wood_bucket
         Item_Amount: 4
     - rid: 579703840970375171
@@ -98,6 +103,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 4
+        flagCompleteOverride: ReturnedToSponglefritzWithSap
         Item_ID: maple_sap
         Item_Amount: 4
     - rid: 579703840970375172
@@ -108,6 +114,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 4
+        flagCompleteOverride: 
         flag_id: ReturnedToSponglefritzWithSap
     - rid: 579703929334398976
       type: {class: ObjectiveCollectItems, ns: , asm: Assembly-CSharp}
@@ -117,6 +124,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 5
+        flagCompleteOverride: ObtainRailGrindBootsFromSponglefritz
         Item_ID: animal_hide
         Item_Amount: 10
     - rid: 579703929334398977
@@ -127,6 +135,7 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 5
+        flagCompleteOverride: ObtainRailGrindBootsFromSponglefritz
         Item_ID: sticky_sap
         Item_Amount: 10
     - rid: 579703929334398978
@@ -137,4 +146,5 @@ MonoBehaviour:
         StayCompleted: 1
         isComplete: 1
         ObjectiveIDCollection: 5
+        flagCompleteOverride: 
         flag_id: ObtainRailGrindBootsFromSponglefritz
