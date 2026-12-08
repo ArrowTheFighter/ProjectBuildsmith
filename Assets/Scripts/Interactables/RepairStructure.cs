@@ -47,7 +47,8 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
     public int Get_Unique_ID { get => unique_id; set { unique_id = value; } }
     public bool EnableOnLoad;
     public int unique_id;
-    public int LoadPriority;
+    [field: SerializeField]
+    public int LoadPriority { get; private set; } = 0;
 
     public bool Get_Should_Save { get => is_repaired; }
 
@@ -68,8 +69,14 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
     [Header("Audio")]
     public AudioCollection[] StarParticleAudio;
 
+    public bool DebugThisScript;
+
     void Awake()
     {
+        if(DebugThisScript)
+        {
+            Debug.Log($"We are debugging: {gameObject.name}");
+        }
         if (loadOnAwake)
         {
             StartCoroutine(LoadStructure());
@@ -322,8 +329,13 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
 
     IEnumerator LoadStructure()
     {
+
         yield return new WaitForSeconds(1f);
         //onFinished?.Invoke();
+        if(DebugThisScript)
+        {
+            Debug.Log("We debuggin");
+        }
         onSkipLoad?.Invoke();
         AssignFlag();
         is_repaired = true;
@@ -343,6 +355,10 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
 
     public void SaveLoaded(SaveFileStruct saveFileStruct)
     {
+        if(DebugThisScript)
+        {
+            Debug.Log("We debuggin");
+        }
         if (!gameObject.activeSelf)
             if(!EnableOnLoad)
                 loadOnAwake = true;
@@ -352,7 +368,20 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
                 StartCoroutine(LoadStructure());
             }
         else
-            StartCoroutine(LoadStructure());
+            if(!gameObject.activeInHierarchy)
+            {
+                if (!EnableOnLoad)
+                    loadOnAwake = true;
+                else
+                {
+                    gameObject.SetActive(true);
+                    StartCoroutine(LoadStructure());
+                }
+            }else
+            {
+
+                StartCoroutine(LoadStructure());
+            }
     }
 
     public static float CalculateProgressPercentage(item_requirement[] starting, item_requirement[] current)
