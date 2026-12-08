@@ -27,7 +27,7 @@ MonoBehaviour:
         mscorlib
     - Name: 
       Entry: 12
-      Data: 45
+      Data: 46
     - Name: 
       Entry: 7
       Data: 1|DS.Data.Save.DSNodeSaveData, Assembly-CSharp-Editor
@@ -3048,7 +3048,7 @@ MonoBehaviour:
       Data: IsTrue
     - Name: <NodeID>k__BackingField
       Entry: 1
-      Data: bab63aa4-d331-4768-85f6-1515c3b74445
+      Data: a2ec66cd-de78-4d9f-bd97-4d21b28666a5
     - Name: 
       Entry: 8
       Data: 
@@ -3325,6 +3325,79 @@ MonoBehaviour:
       Entry: 8
       Data: 
     - Name: 
+      Entry: 7
+      Data: 139|DSRunEventSaveData, Assembly-CSharp-Editor
+    - Name: <ID>k__BackingField
+      Entry: 1
+      Data: a2ec66cd-de78-4d9f-bd97-4d21b28666a5
+    - Name: <Name>k__BackingField
+      Entry: 1
+      Data: TeachCogRecipeSound
+    - Name: <Text>k__BackingField
+      Entry: 1
+      Data: Dialogue text.
+    - Name: <LocalizedKey>k__BackingField
+      Entry: 6
+      Data: 
+    - Name: <Choices>k__BackingField
+      Entry: 7
+      Data: 140|System.Collections.Generic.List`1[[DS.Data.Save.DSChoiceSaveData,
+        Assembly-CSharp-Editor]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 1
+    - Name: 
+      Entry: 7
+      Data: 141|DS.Data.Save.DSChoiceSaveData, Assembly-CSharp-Editor
+    - Name: <Text>k__BackingField
+      Entry: 1
+      Data: Output
+    - Name: LocalizeKey
+      Entry: 6
+      Data: 
+    - Name: OutputID
+      Entry: 6
+      Data: 
+    - Name: <NodeID>k__BackingField
+      Entry: 1
+      Data: bab63aa4-d331-4768-85f6-1515c3b74445
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: <GroupID>k__BackingField
+      Entry: 1
+      Data: 73d94066-3ac1-4878-b698-d68e89fa2e73
+    - Name: <DialogueType>k__BackingField
+      Entry: 3
+      Data: 7
+    - Name: <Position>k__BackingField
+      Entry: 7
+      Data: UnityEngine.Vector2, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 4399
+    - Name: 
+      Entry: 4
+      Data: 1040
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: CloseDialog
+      Entry: 5
+      Data: false
+    - Name: event_id
+      Entry: 1
+      Data: TeachCogRecipeSound
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
       Entry: 13
       Data: 
     - Name: 
@@ -3334,16 +3407,16 @@ MonoBehaviour:
   <Groups>k__BackingField:
   - <ID>k__BackingField: 89a26871-a9ad-41ed-8760-24c262a2c4ab
     <Name>k__BackingField: QuestComplete
-    <Position>k__BackingField: {x: 918.0001, y: 411}
+    <Position>k__BackingField: {x: 918, y: 411}
   - <ID>k__BackingField: 73d94066-3ac1-4878-b698-d68e89fa2e73
     <Name>k__BackingField: QuestStartAndInProgress
-    <Position>k__BackingField: {x: 912.0001, y: 902.99976}
+    <Position>k__BackingField: {x: 912, y: 903.00006}
   - <ID>k__BackingField: 37e73e24-a755-4b42-8ae9-3a931d845776
     <Name>k__BackingField: AfterQuestDialog
-    <Position>k__BackingField: {x: 940.9999, y: -57}
+    <Position>k__BackingField: {x: 941, y: -57}
   - <ID>k__BackingField: a4f9f1f6-3817-403e-9ff0-e41614efa0dd
     <Name>k__BackingField: ForceDialog
-    <Position>k__BackingField: {x: -2900.9998, y: -218.99988}
+    <Position>k__BackingField: {x: -2901, y: -219}
   <OldGroupNames>k__BackingField:
   - QuestComplete
   - QuestStartAndInProgress
@@ -3389,6 +3462,7 @@ MonoBehaviour:
       - CloseDialog
       - Return To Start
       - UnlockRecipe
+      - TeachCogRecipeSound
     - Key: QuestComplete
       Value:
       - DialogueName7AdolinForce
