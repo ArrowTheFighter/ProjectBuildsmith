@@ -71,8 +71,6 @@ public class GameSettings : MonoBehaviour
     void Awake()
     {
         LoadSettingsFromFile();
-
-        Application.targetFrameRate = 60;
     }
 
     void Start()

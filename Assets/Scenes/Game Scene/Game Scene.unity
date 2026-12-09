@@ -246073,6 +246073,7 @@ MonoBehaviour:
   - {fileID: 84636188}
   FramerateCapSliders:
   - {fileID: 863154133}
+  - {fileID: 2144017000}
 --- !u!1001 &268847846
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -793747,6 +793748,18 @@ PrefabInstance:
       propertyPath: centerScreenNotifcationScript
       value: 
       objectReference: {fileID: 389915793}
+    - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
+      propertyPath: setFrameRateLimitTexts.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
+      propertyPath: 'setFrameRateLimitTexts.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1123743665}
+    - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
+      propertyPath: 'setFrameRateLimitTexts.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1552023248}
     - target: {fileID: 6751538944417484391, guid: 16a16a8d4e7713c41bcbc6ccd7e0cc5b, type: 3}
       propertyPath: InitalCutsceneEvent.m_PersistentCalls.m_Calls.Array.size
       value: 0
@@ -1849261,6 +1849274,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 175792495062916448, guid: 4f96e06aae464b04592139b54032a8f3, type: 3}
   m_PrefabInstance: {fileID: 2143974995}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2144017000 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7696921595554208686, guid: 097ea86b11297c14d85802fe6eb642a7, type: 3}
+  m_PrefabInstance: {fileID: 1123743661}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &2144162576
 PrefabInstance:
   m_ObjectHideFlags: 0

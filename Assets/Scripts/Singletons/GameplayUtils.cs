@@ -109,8 +109,9 @@ public class GameplayUtils : MonoBehaviour
         ScriptRefrenceSingleton.instance.gameSettings.OnVsyncChanged += SetVsync;
         ScriptRefrenceSingleton.instance.gameSettings.OnAntiAliasingChanged += SetAntiAliasing;
         ScriptRefrenceSingleton.instance.gameSettings.OnRenderScaleChanged += SetRenderScale;
+        ScriptRefrenceSingleton.instance.gameSettings.OnFramerateCapChanged += SetFramerateCap;
 
-        if(canCheat)
+        if (canCheat)
         {
             PowerConsole.Initialise();
 
@@ -331,6 +332,11 @@ public class GameplayUtils : MonoBehaviour
     public void SetVsync(bool value)
     {
         QualitySettings.vSyncCount = value ? 1 : 0;
+    }
+
+    public void SetFramerateCap(int value)
+    {
+        Application.targetFrameRate = value;
     }
 
     void ToggleUIInputAction(InputAction.CallbackContext context)
