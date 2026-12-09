@@ -27,6 +27,7 @@ public class GameplayUtils : MonoBehaviour
     [SerializeField] CanvasGroup worldCanvasGroup;
     [SerializeField] GameObject BuildNumCanvas;
     [SerializeField] Slider Main_volume_slider;
+    [SerializeField] SetFrameRateLimitText[] setFrameRateLimitTexts;
     [SerializeField] public ItemPickupNotifcationScript itemPickupNotifcationScript;
     [SerializeField] public ItemPickupNotifcationScript centerScreenNotifcationScript;
     [SerializeField] PlayerAudio playerAudio;
@@ -119,7 +120,11 @@ public class GameplayUtils : MonoBehaviour
         worldCanvasGroup.alpha = 0;
 
         //PowerConsole.OpenCloseHotkeys = new List<KeyCode> { KeyCode.LeftControl,KeyCode.BackQuote};
-
+        foreach(var textScript in setFrameRateLimitTexts)
+        {
+            ScriptRefrenceSingleton.instance.gameSettings.OnSettingsInitalized += textScript.SetTextInital;
+            ScriptRefrenceSingleton.instance.gameSettings.OnFramerateCapChanged += textScript.SetText;
+        }
 
     }
 

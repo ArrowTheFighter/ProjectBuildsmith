@@ -47,6 +47,7 @@ public class GameSettings : MonoBehaviour
     public Slider[] RenderScaleSliders;
 
     public TMP_Dropdown[] FullScreenDropdowns;
+    public Slider[] FramerateCapSliders;
 
     public Action<bool> OnVsyncChanged;
     public Action<bool> OnAntiAliasingChanged;
@@ -55,10 +56,11 @@ public class GameSettings : MonoBehaviour
     public Action<float> OnRenderScaleChanged;
 
     public Action<int> OnFullscreenChanged;
+    public Action<int> OnFramerateCapChanged;
 
 
 
-
+    public Action OnSettingsInitalized;
 
     float startingVolume;
     // private static string screenFlashKey = "ScreenFlash";
@@ -69,6 +71,8 @@ public class GameSettings : MonoBehaviour
     void Awake()
     {
         LoadSettingsFromFile();
+
+        Application.targetFrameRate = 60;
     }
 
     void Start()
@@ -88,6 +92,7 @@ public class GameSettings : MonoBehaviour
 
         SetInitalSettings();
         SetUIValues();
+        OnSettingsInitalized?.Invoke();
     }
 
     public void ResetSettingsToDefault()
@@ -120,6 +125,7 @@ public class GameSettings : MonoBehaviour
         foreach (var t in EnableCompassToggles) t.isOn = settingsContainer.CompassEnabled;
         foreach (var t in RenderScaleSliders) t.value = settingsContainer.RenderScale;
         foreach (var t in FullScreenDropdowns) t.value = settingsContainer.Fullscreen;
+        foreach (var t in FramerateCapSliders) t.value = settingsContainer.FramerateCap;
 
     }
 
@@ -144,6 +150,7 @@ public class GameSettings : MonoBehaviour
         SetAntiAliasing(settingsContainer.AntiAliasing);
         SetEnableCompass(settingsContainer.CompassEnabled);
         SetRenderScale(settingsContainer.RenderScale);
+        SetFramerateCap(settingsContainer.FramerateCap);
     }
 
     public void SetScreenFlashSetting(bool value)
@@ -258,6 +265,15 @@ public class GameSettings : MonoBehaviour
         }
 
         OnFullscreenChanged?.Invoke(value);
+    }
+
+    public void SetFramerateCap(float value)
+    {
+        int valueAsInt = Mathf.RoundToInt(value);
+        settingsContainer.FramerateCap = valueAsInt;
+        OnFramerateCapChanged?.Invoke(valueAsInt);
+
+        SetUIValues();
     }
 
     // void ScreenFlashAccesibilitySetting()
@@ -378,5 +394,7 @@ public class SettingsContainer
     public bool AntiAliasing;
     public float RenderScale = 1f;
     public int Fullscreen;
+    public int FramerateCap = 60;
     public bool CompassEnabled = true;
+    
 }
