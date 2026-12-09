@@ -305827,9 +305827,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 997922984438900455, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
       insertIndex: -1
       addedObject: {fileID: 461320906}
-    - targetCorrespondingSourceObject: {fileID: 4941920209107873513, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
 --- !u!1001 &337369315
 PrefabInstance:
@@ -406569,6 +406566,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
+      propertyPath: <LoadPriority>k__BackingField
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4213172738255064692, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       propertyPath: itemsRequired.Array.data[0].item_id
       value: plank
       objectReference: {fileID: 0}
@@ -406677,7 +406678,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6258122834126142974, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
       insertIndex: -1
       addedObject: {fileID: 791410917}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6965827811594262873, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 458899359}
   m_SourcePrefab: {fileID: 100100000, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
 --- !u!4 &458899356 stripped
 Transform:
@@ -406694,6 +406698,23 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6965827811594262873, guid: 3dbd027a716219d4ea417f551b2a8f70, type: 3}
   m_PrefabInstance: {fileID: 458899355}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &458899359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 458899358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 546bf51acb4e70146a970cda5a793714, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveEnabledState
+  SaveWhenActive: 1
+  OnlyCheckSelfActive: 0
+  unique_id: 0
+  <LoadPriority>k__BackingField: 0
+  DebugThisScript: 0
 --- !u!23 &458911730 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 732601616285574160, guid: 5aef104f711a39345a83df9628b47c90, type: 3}
@@ -532493,9 +532514,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 997922984438900455, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1984113123}
-    - targetCorrespondingSourceObject: {fileID: 4941920209107873513, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
 --- !u!1001 &602031535
 PrefabInstance:
@@ -783455,9 +783473,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 997922984438900455, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1663755460}
-    - targetCorrespondingSourceObject: {fileID: 4941920209107873513, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
 --- !u!1001 &898307103
 PrefabInstance:
@@ -838649,7 +838664,7 @@ MonoBehaviour:
   SaveWhenActive: 0
   OnlyCheckSelfActive: 0
   unique_id: 7
-  <LoadPriority>k__BackingField: 0
+  <LoadPriority>k__BackingField: 10
   DebugThisScript: 0
 --- !u!114 &960114302
 MonoBehaviour:
@@ -1075245,9 +1075260,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 997922984438900455, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1781472406}
-    - targetCorrespondingSourceObject: {fileID: 4941920209107873513, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 520462e39a4fab44280baa508cb8f583, type: 3}
 --- !u!1001 &1232202103
 PrefabInstance:
@@ -1129530,14 +1129542,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 6752223258283341011, guid: 9efba9d8a00d21e42863dde47208f70d, type: 3}
-      propertyPath: m_Mesh
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 6899337874977828801, guid: 9efba9d8a00d21e42863dde47208f70d, type: 3}
-      propertyPath: m_Mesh
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 26886868009721083, guid: fd0810158cf45d543b1f86b960ea3082, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -1129585,6 +1129589,14 @@ PrefabInstance:
     - target: {fileID: 5440436259735647869, guid: fd0810158cf45d543b1f86b960ea3082, type: 3}
       propertyPath: m_Name
       value: BouncePad (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6752223258283341011, guid: 9efba9d8a00d21e42863dde47208f70d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6899337874977828801, guid: 9efba9d8a00d21e42863dde47208f70d, type: 3}
+      propertyPath: m_Mesh
+      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1860223,7 +1860235,7 @@ MonoBehaviour:
         m_CallState: 2
   EnableOnLoad: 1
   unique_id: 334
-  <LoadPriority>k__BackingField: 0
+  <LoadPriority>k__BackingField: 5
   ParticleForceField: {fileID: 7330541605027501761}
   ParticleKillTrigger: {fileID: 2257611914700972363}
   starParticle: {fileID: 5278782027656063210}
@@ -1860331,7 +1860343,7 @@ MonoBehaviour:
         m_CallState: 2
   EnableOnLoad: 0
   unique_id: 346
-  <LoadPriority>k__BackingField: 0
+  <LoadPriority>k__BackingField: 5
   ParticleForceField: {fileID: 7330541605440376911}
   ParticleKillTrigger: {fileID: 2257611915128530885}
   starParticle: {fileID: 5278782028320075364}
@@ -1860421,7 +1860433,7 @@ MonoBehaviour:
         m_CallState: 2
   EnableOnLoad: 1
   unique_id: 343
-  <LoadPriority>k__BackingField: 0
+  <LoadPriority>k__BackingField: 5
   ParticleForceField: {fileID: 7330541605136251205}
   ParticleKillTrigger: {fileID: 2257611914891497167}
   starParticle: {fileID: 5278782028083038062}
