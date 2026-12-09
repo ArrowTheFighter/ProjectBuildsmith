@@ -46,6 +46,8 @@ public class ScriptRefrenceSingleton : MonoBehaviour
 
     public SteamAchievementManager steamAchievementManager;
 
+    public MusicManager musicManager;
+
     static bool notFirstTimeStarted;
 
     public static bool is_ready;
