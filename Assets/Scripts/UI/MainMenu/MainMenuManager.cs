@@ -18,6 +18,7 @@ public class MainMenuManager : MonoBehaviour
     public GameObject SaveSlot1Button;
     public GameObject LoadGameBackButton;
     public LoadGameButton[] loadGameButtons;
+    public SaveFileItemLoader[] saveFileItemLoaders;
 
     [Header("Settings Panel")]
     public GameObject SettingsPanel;
@@ -97,6 +98,10 @@ public class MainMenuManager : MonoBehaviour
         foreach(var loadGameButton in loadGameButtons)
         {
             loadGameButton.UpdateText();
+        }
+        foreach(var itemLoader in saveFileItemLoaders)
+        {
+            itemLoader.UpdateElements();
         }
 
         CloseAllPanels();

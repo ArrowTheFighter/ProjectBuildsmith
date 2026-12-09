@@ -163,6 +163,15 @@ public class SaveLoadManager : MonoBehaviour
         }
     }
 
+    public SaveFileStruct GetSaveFileStruct(string file_name)
+    {
+        if(!CheckIfFileExists(file_name)) return new SaveFileStruct();
+        string SaveFile = Path.Combine(FilePath, file_name + ".txt");
+        string json = File.ReadAllText(SaveFile);
+        SaveFileStruct saveFileStruct = JsonConvert.DeserializeObject<SaveFileStruct>(json);
+        return saveFileStruct;
+    }
+
     public bool CheckIfFileExists(string file_name)
     {
         InsureFilePathExists();
