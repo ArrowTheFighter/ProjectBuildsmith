@@ -274,6 +274,10 @@ public class GameplayUtils : MonoBehaviour
             case "showrosetarget":
                 RoseTargetObject.GetComponent<MeshRenderer>().enabled = !RoseTargetObject.GetComponent<MeshRenderer>().enabled;
             break;
+            case "setflag":
+                FlagManager.Set_Flag(arguments[1]);
+                Debug.Log($"Setting flag [{arguments[1]}] to true");
+            break;
         }
         // string id = callback.Args["-i"];
         // int amount = int.Parse(callback.Args["-a"]);
