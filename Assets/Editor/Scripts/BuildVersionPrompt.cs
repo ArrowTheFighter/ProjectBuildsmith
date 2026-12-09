@@ -13,7 +13,14 @@ public class BuildVersionPrompt : IPreprocessBuildWithReport
 
         // If not set yet, initialize to 000
         if (string.IsNullOrEmpty(currentVersion))
-            currentVersion = "000";
+            currentVersion = "1.0-000";
+
+        // Extract build number
+        string[] parts = currentVersion.Split('-');
+
+        int num = 0;
+        if (parts.Length > 1)
+            int.TryParse(parts[1], out num);
 
         // Ask if we should bump
         bool increase = EditorUtility.DisplayDialog(
@@ -25,14 +32,11 @@ public class BuildVersionPrompt : IPreprocessBuildWithReport
 
         if (increase)
         {
-            // Parse current number (default 0 if not valid)
-            int num = 0;
-            int.TryParse(currentVersion, out num);
+            num++;
 
-            num++; // Increment
+            // Format: 1.0-001, 1.0-002, etc.
+            string newVersion = $"1.0-{num:000}";
 
-            // Format with leading zeros (001, 002, …, 010, …)
-            string newVersion = $"{num:000}";
             PlayerSettings.bundleVersion = newVersion;
 
             Debug.Log($"[BuildVersionPrompt] Version bumped to {newVersion}");
