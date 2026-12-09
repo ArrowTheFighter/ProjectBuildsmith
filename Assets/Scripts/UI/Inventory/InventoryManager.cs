@@ -795,8 +795,11 @@ public class InventoryManager : MonoBehaviour
                 {
                     if (QuestItemsParent.transform.GetChild(i).TryGetComponent(out QuestInfoButton questInfoButton))
                     {
-                        questInfoButton.SetComplete();
-                        Destroy(questInfoButton.gameObject);
+                        if(info.QuestData ==  questInfoButton.questData)
+                        {
+                            questInfoButton.SetComplete();
+                            Destroy(questInfoButton.gameObject);
+                        }
                     }
                 }
             }
