@@ -41,7 +41,7 @@ public class MusicManager : MonoBehaviour
             yield return null;
         }
         _currentSource.Stop();
-        currentSource = _currentSource;
+        currentSource = nextSource;
         isFading = false;
     }
 
