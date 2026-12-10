@@ -22227,6 +22227,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 26499849}
+  - component: {fileID: 26499850}
   m_Layer: 0
   m_Name: PaperQuestDoorMarkerSaver
   m_TagString: Untagged
@@ -22249,6 +22250,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1751731763}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &26499850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 26499848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2215f885d1873ed4dad90c4238047ea6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveQuestParticle
+  INSTRUCTION: Any quest marker needs to have this script on it's parent to properly
+    save. Don't add any other children to this gameobject
+  unique_id: 1418
 --- !u!1001 &26577018
 PrefabInstance:
   m_ObjectHideFlags: 0
