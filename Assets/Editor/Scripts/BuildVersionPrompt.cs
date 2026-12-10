@@ -35,7 +35,7 @@ public class BuildVersionPrompt : IPreprocessBuildWithReport
             num++;
 
             // Format: 1.0-001, 1.0-002, etc.
-            string newVersion = $"1.0-{num:000}";
+            string newVersion = $"{parts[0]}-{num:000}";
 
             PlayerSettings.bundleVersion = newVersion;
 
