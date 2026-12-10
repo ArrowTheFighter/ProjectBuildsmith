@@ -27,7 +27,7 @@ MonoBehaviour:
         mscorlib
     - Name: 
       Entry: 12
-      Data: 49
+      Data: 50
     - Name: 
       Entry: 7
       Data: 1|DS.Data.Save.DSNodeSaveData, Assembly-CSharp-Editor
@@ -526,7 +526,7 @@ MonoBehaviour:
       Data: IsFalse
     - Name: <NodeID>k__BackingField
       Entry: 1
-      Data: 58f1025c-7adb-4e47-84d3-cd51427357a7
+      Data: d4b76b6a-100a-4fb7-98b2-f6b32232609c
     - Name: 
       Entry: 8
       Data: 
@@ -3731,6 +3731,79 @@ MonoBehaviour:
       Entry: 8
       Data: 
     - Name: 
+      Entry: 7
+      Data: 157|DSRunEventSaveData, Assembly-CSharp-Editor
+    - Name: <ID>k__BackingField
+      Entry: 1
+      Data: d4b76b6a-100a-4fb7-98b2-f6b32232609c
+    - Name: <Name>k__BackingField
+      Entry: 1
+      Data: RemoveQuestMarker
+    - Name: <Text>k__BackingField
+      Entry: 1
+      Data: Dialogue text.
+    - Name: <LocalizedKey>k__BackingField
+      Entry: 6
+      Data: 
+    - Name: <Choices>k__BackingField
+      Entry: 7
+      Data: 158|System.Collections.Generic.List`1[[DS.Data.Save.DSChoiceSaveData,
+        Assembly-CSharp-Editor]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 1
+    - Name: 
+      Entry: 7
+      Data: 159|DS.Data.Save.DSChoiceSaveData, Assembly-CSharp-Editor
+    - Name: <Text>k__BackingField
+      Entry: 1
+      Data: Output
+    - Name: LocalizeKey
+      Entry: 6
+      Data: 
+    - Name: OutputID
+      Entry: 6
+      Data: 
+    - Name: <NodeID>k__BackingField
+      Entry: 1
+      Data: 58f1025c-7adb-4e47-84d3-cd51427357a7
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: <GroupID>k__BackingField
+      Entry: 1
+      Data: 961e65dd-0b30-459c-aa7a-f7693efe8c2f
+    - Name: <DialogueType>k__BackingField
+      Entry: 3
+      Data: 7
+    - Name: <Position>k__BackingField
+      Entry: 7
+      Data: UnityEngine.Vector2, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 1396
+    - Name: 
+      Entry: 4
+      Data: 1398
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: CloseDialog
+      Entry: 5
+      Data: false
+    - Name: event_id
+      Entry: 1
+      Data: RemoveQuestMarker
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
       Entry: 13
       Data: 
     - Name: 
@@ -3740,7 +3813,7 @@ MonoBehaviour:
   <Groups>k__BackingField:
   - <ID>k__BackingField: 961e65dd-0b30-459c-aa7a-f7693efe8c2f
     <Name>k__BackingField: QuestStart
-    <Position>k__BackingField: {x: 1744, y: 1315}
+    <Position>k__BackingField: {x: 1371, y: 1315}
   - <ID>k__BackingField: 560bac2a-7758-468a-ba5e-ce15ed78882f
     <Name>k__BackingField: QuestComplete
     <Position>k__BackingField: {x: 1765, y: 238}
@@ -3749,7 +3822,7 @@ MonoBehaviour:
     <Position>k__BackingField: {x: 1780, y: -217}
   - <ID>k__BackingField: e26c92bc-f239-4020-a4e9-4f5283d4b2a9
     <Name>k__BackingField: ForceDialog
-    <Position>k__BackingField: {x: 1757, y: 2176.0002}
+    <Position>k__BackingField: {x: 1757, y: 2176}
   <OldGroupNames>k__BackingField:
   - QuestStart
   - QuestComplete
@@ -3794,6 +3867,7 @@ MonoBehaviour:
       - DialogueName12
       - DialogueName14
       - DialogueName3
+      - RemoveQuestMarker
     - Key: QuestComplete
       Value:
       - ItemCheck
