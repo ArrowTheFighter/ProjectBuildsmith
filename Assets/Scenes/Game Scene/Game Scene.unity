@@ -1472693,8 +1472693,31 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -6376894192594649566, guid: af87979b6e40d8a45a4474a595a210dd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1698303910}
   m_SourcePrefab: {fileID: 100100000, guid: af87979b6e40d8a45a4474a595a210dd, type: 3}
+--- !u!1 &1698303909 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6376894192594649566, guid: af87979b6e40d8a45a4474a595a210dd, type: 3}
+  m_PrefabInstance: {fileID: 1698303908}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1698303910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1698303909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 165de0c816e970340bb89b0b520ef1dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotatingObject
+  Rotation_Vector: {x: 0, y: 0, z: 15}
+  speed_multiplier: 1
+  Running: 1
 --- !u!1001 &1698329579
 PrefabInstance:
   m_ObjectHideFlags: 0
