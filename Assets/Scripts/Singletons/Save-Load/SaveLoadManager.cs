@@ -353,6 +353,7 @@ public class SaveLoadManager : MonoBehaviour
         OnSaveLoaded?.Invoke(saveFileStruct);
         Debug.Log("Loaded save file");
         StartCoroutine(SetCanSaveAfterDelay(1));
+        ScriptRefrenceSingleton.instance.retroactiveAchievementUnlocker.TryUnlockAllAchievements();
         return true;
 
     }

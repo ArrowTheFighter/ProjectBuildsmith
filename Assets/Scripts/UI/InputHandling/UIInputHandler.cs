@@ -45,6 +45,7 @@ public class UIInputHandler : MonoBehaviour
             }
         }
         OnSchemeChange?.Invoke(currentScheme);
+        Debug.Log($"Controls have changed. New Scheme = {currentScheme}");
 
     }
 

@@ -34,6 +34,7 @@ public class UIIconHandler : MonoBehaviour
             {
                 CurrentControlDevice = context.control.device.name;
                 InputDeviceChanged?.Invoke();
+                Debug.Log($"Current Control Device changed. New device = {CurrentControlDevice}");
             }
         }
     }

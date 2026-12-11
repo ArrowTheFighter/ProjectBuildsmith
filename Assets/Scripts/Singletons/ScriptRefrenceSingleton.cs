@@ -48,6 +48,8 @@ public class ScriptRefrenceSingleton : MonoBehaviour
 
     public MusicManager musicManager;
 
+    public RetroactiveAchievementUnlocker retroactiveAchievementUnlocker;
+
     static bool notFirstTimeStarted;
 
     public static bool is_ready;
