@@ -7,6 +7,7 @@ public class SteamAchievementManager : MonoBehaviour
     {
         if (!SteamManager.Initialized)
         {
+            Debug.Log("SteamManger was not Initialized");
             return;
         }
 
