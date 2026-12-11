@@ -306,7 +306,7 @@ public class GameplayUtils : MonoBehaviour
         // -- Reset Flags --
         FlagManager.wipe_flag_list();
         //cameraInputComponent = playerMovement_script.transform.GetComponentInChildren<CinemachineInputAxisController>();
-        AudioListener.volume = Main_volume_slider.value;
+        //AudioListener.volume = Main_volume_slider.value;
 
        
         inventoryManager.OnInventoryUpdated += gemScreenCheck;

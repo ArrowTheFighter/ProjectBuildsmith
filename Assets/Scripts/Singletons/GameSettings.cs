@@ -70,6 +70,8 @@ public class GameSettings : MonoBehaviour
 
     void Awake()
     {
+        AudioListener.volume = 0.001f;
+        StartCoroutine(fadeInAudio());
         LoadSettingsFromFile();
     }
 
@@ -82,6 +84,22 @@ public class GameSettings : MonoBehaviour
         //ScreenShakeAccesibilitySetting();
         //SensitivitySetting();
         StartCoroutine(waitBeforeSettingValues());
+    }
+
+    IEnumerator fadeInAudio()
+    {
+        float progress = 0;
+        while(progress < 3)
+        {
+            progress += Time.deltaTime;
+            if(progress > 3)
+            {
+                break;
+            }
+            AudioListener.volume = progress / 3;
+            yield return null;
+        }
+        AudioListener.volume = 1;
     }
 
     IEnumerator waitBeforeSettingValues()

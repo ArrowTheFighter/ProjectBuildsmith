@@ -117,8 +117,8 @@ public class MainMenuManager : MonoBehaviour
     {
         CloseAllPanels();
         SettingsPanel.SetActive(true);
-        CloseAllSettingsMenus();
-        OpenControlsMenu();
+        //CloseAllSettingsMenus();
+        //OpenControlsMenu();
         ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
         ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = settingsBackButton;
         ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
@@ -146,43 +146,43 @@ public class MainMenuManager : MonoBehaviour
         OpenAccessibilityButton.interactable = true;
     }
 
-    public void OpenAudioMenu()
-    {
-        CloseAllSettingsMenus();
-        AudioMenu.SetActive(true);
-        OpenAudioButton.interactable = false;
-        ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenAccessibilityButton.gameObject;
-        ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
-    }
+    // public void OpenAudioMenu()
+    // {
+    //     CloseAllSettingsMenus();
+    //     AudioMenu.SetActive(true);
+    //     OpenAudioButton.interactable = false;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenAccessibilityButton.gameObject;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
+    // }
 
-    public void OpenControlsMenu()
-    {
-        CloseAllSettingsMenus();
-        ControlsMenu.SetActive(true);
-        OpenControlsButton.interactable = false;
-        ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenGraphicsButton.gameObject;
-        ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
-    }
+    // public void OpenControlsMenu()
+    // {
+    //     CloseAllSettingsMenus();
+    //     ControlsMenu.SetActive(true);
+    //     OpenControlsButton.interactable = false;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenGraphicsButton.gameObject;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
+    // }
 
-    public void OpenGraphicsMenu()
-    {
-        CloseAllSettingsMenus();
-        GraphicsMenu.SetActive(true);
-        OpenGraphicsButton.interactable = false;
-        ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenAudioButton.gameObject;
-        ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
-    }
+    // public void OpenGraphicsMenu()
+    // {
+    //     CloseAllSettingsMenus();
+    //     GraphicsMenu.SetActive(true);
+    //     OpenGraphicsButton.interactable = false;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenAudioButton.gameObject;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
+    // }
 
-    public void OpenAccessibilityMenu()
-    {
-        CloseAllSettingsMenus();
-        AccessibilityMenu.SetActive(true);
-        OpenAccessibilityButton.interactable = false;
-        ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenControlsButton.gameObject;
-        ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
-    }
+    // public void OpenAccessibilityMenu()
+    // {
+    //     CloseAllSettingsMenus();
+    //     AccessibilityMenu.SetActive(true);
+    //     OpenAccessibilityButton.interactable = false;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = OpenControlsButton.gameObject;
+    //     ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
+    // }
 }
