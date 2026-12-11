@@ -1,15 +1,24 @@
 using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class SaveFileItemLoader : MonoBehaviour
+public class SaveFileItemLoader : MonoBehaviour, IPointerExitHandler
 {
     [SerializeField] string saveFileID;
     [SerializeField] itemAmountGroup[] itemAmountsToShow;
     [SerializeField] Image toolImage;
     [SerializeField] LoadGameButton loadGameButton;
-    
+    [SerializeField] UnityEvent OnMouseLeaveUnityEvent;
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        Debug.Log($"Mouse left file for {saveFileID}");
+        OnMouseLeaveUnityEvent?.Invoke();
+    }
+
     public void UpdateElements()
     {
         loadGameButton.UpdateText();

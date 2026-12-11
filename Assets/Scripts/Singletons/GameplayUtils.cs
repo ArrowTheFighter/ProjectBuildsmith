@@ -49,6 +49,7 @@ public class GameplayUtils : MonoBehaviour
     bool open_menu;
     public bool CanPause;
     public bool CanCheat;
+    public bool InMainMenu {get; private set;} = true;
     bool UI_Is_Hidden;
     public RecipeDatabase RecipeDatabase;
     public Dictionary<string, int> ItemsCrafted = new Dictionary<string, int>();
@@ -70,6 +71,7 @@ public class GameplayUtils : MonoBehaviour
 
     [Header("Rose target debug")]
     [SerializeField] GameObject RoseTargetObject;
+
 
     void Awake()
     {
@@ -158,6 +160,11 @@ public class GameplayUtils : MonoBehaviour
     void ToggleBuildNum(InputAction.CallbackContext context)
     {
         BuildNumCanvas.SetActive(!BuildNumCanvas.activeInHierarchy);
+    }
+
+    public void SetInMainMenu(bool isInMainMenu)
+    {
+        InMainMenu = isInMainMenu;
     }
 
     void OnEnable()

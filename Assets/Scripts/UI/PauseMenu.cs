@@ -10,10 +10,15 @@ public class PauseMenu : MonoBehaviour
     [SerializeField] GameObject DiscordButton;
 
     [SerializeField] GameObject[] settingsTabs;
+    [SerializeField] CanvasGroup pauseMenuCanvasGroup;
 
 
     public void OpenMainScreen()
     {
+        pauseMenuCanvasGroup.alpha = 1;
+        pauseMenuCanvasGroup.interactable = true;
+        pauseMenuCanvasGroup.blocksRaycasts = true;
+
         SettingsScreen.SetActive(false);
         MainScreen.SetActive(true);
         DiscordButton.SetActive(true);
@@ -24,11 +29,15 @@ public class PauseMenu : MonoBehaviour
 
     public void OpenSettingsScreen()
     {
+        pauseMenuCanvasGroup.alpha = 0;
+        pauseMenuCanvasGroup.interactable = false;
+        pauseMenuCanvasGroup.blocksRaycasts = false;
+
         MainScreen.SetActive(false);
         SettingsScreen.SetActive(true);
         DiscordButton.SetActive(false);
-        GetComponent<SettingsMenuManager>().OpenControlsMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = SettingsBackButton.gameObject;
+        //GetComponent<SettingsMenuManager>().OpenControlsMenu();
+        //ScriptRefrenceSingleton.instance.uIInputHandler.defaultButton = SettingsBackButton.gameObject;
         ScriptRefrenceSingleton.instance.uIInputHandler.ClosedMenu();
         ScriptRefrenceSingleton.instance.uIInputHandler.OpenedMenu();
         //SettingsBackButton.Select();

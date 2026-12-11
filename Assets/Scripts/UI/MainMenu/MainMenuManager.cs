@@ -61,6 +61,7 @@ public class MainMenuManager : MonoBehaviour
     {
         ScriptRefrenceSingleton.instance.gameplayUtils.CloseMenu();
         ScriptRefrenceSingleton.instance.gameplayUtils.SetCanPause(true);
+        ScriptRefrenceSingleton.instance.gameplayUtils.SetInMainMenu(false);
         MainMenuCam.SetActive(false);
         MainMenuContents.GetComponent<CanvasGroup>().alpha = 0;
         LoadGamePanel.GetComponent<CanvasGroup>().alpha = 0;
