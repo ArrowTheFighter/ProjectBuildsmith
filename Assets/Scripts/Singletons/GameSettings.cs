@@ -388,7 +388,7 @@ public class SettingsContainer
     public float SoundEffectsVolume = 0.35f;
 
     //Graphics
-    public bool VSync = true;
+    public bool VSync = false;
     public bool AntiAliasing;
     public float RenderScale = 1f;
     public int Fullscreen;
