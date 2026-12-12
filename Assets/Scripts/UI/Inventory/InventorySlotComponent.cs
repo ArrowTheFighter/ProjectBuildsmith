@@ -507,7 +507,7 @@ public class InventorySlotComponent : MonoBehaviour, IPointerEnterHandler, IPoin
     {
         string newText = amount_text.ToString();
         if (amount_text == 0) newText = "";
-
-        slotAmountText.text = newText;
-     }
+        string prefix = "<font-weight=500>";
+        slotAmountText.text = $"{prefix}{newText}";
+    }
 }
