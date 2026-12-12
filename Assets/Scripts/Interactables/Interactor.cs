@@ -76,6 +76,7 @@ public class Interactor : MonoBehaviour
 
     void Interact(InputAction.CallbackContext context)
     {
+        if(ScriptRefrenceSingleton.instance.cutsceneManager.cutsceneIsRunning) return;
         if (interactable != null)
         {
             interactable.Interact(this);

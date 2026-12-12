@@ -321,7 +321,11 @@ public class DashAbility : PlayerAbility
         isDashing = false;
         characterMovement.OnDashStop?.Invoke();
         characterMovement.playerAnimationController.animator.SetBool("Bonking", false);
-        characterMovement.MovementControlledByAbility = false;
+        if (!ScriptRefrenceSingleton.instance.cutsceneManager.cutsceneIsRunning)
+        {
+            characterMovement.MovementControlledByAbility = false;
+        }
+            
 
        // Vector3 characterForward = characterMovement.orientation.forward;
         //characterForward.y = 0;
