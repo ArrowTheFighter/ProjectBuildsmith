@@ -9,11 +9,15 @@ public class ActivateAfterXAmountOfTimes : MonoBehaviour
     public UnityEvent Activate;
     bool activated;
 
+    public bool DebugThisScript;
 
     public void InscreaseAmount()
     {
         currentAmount++;
-        Debug.Log($"New amount is {currentAmount}");
+        if(DebugThisScript)
+        {
+            Debug.Log($"New amount is {currentAmount}", gameObject);
+        }
         if (currentAmount >= RequiredAmount && !activated)
         {
             Activate?.Invoke();

@@ -75,7 +75,7 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
     {
         if(DebugThisScript)
         {
-            Debug.Log($"We are debugging: {gameObject.name}");
+            //Debug.Log($"We are debugging: {gameObject.name}");
         }
         if (loadOnAwake)
         {
@@ -334,7 +334,7 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
         //onFinished?.Invoke();
         if(DebugThisScript)
         {
-            Debug.Log("We debuggin");
+            Debug.Log($"Repair script {gameObject.name} is loading it's structure", gameObject);
         }
         onSkipLoad?.Invoke();
         AssignFlag();
@@ -345,7 +345,7 @@ public class RepairStructure : MonoBehaviour, IInteractable, ISaveable
 
 
         OnLoadSkipEvent?.Invoke();
-        Debug.Log($"Calling OnLoadSkipEvent on {gameObject.name}",gameObject);
+        //Debug.Log($"Calling OnLoadSkipEvent on {gameObject.name}",gameObject);
         // if (RepairEvent.GetPersistentEventCount() <= 0)
         //     FinishedStructure.transform.localScale = scaleOutSize;
         // else
