@@ -1579994,7 +1579994,49 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5d1ed418a9d0974bab55e94f2f2509f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroactiveAchievementUnlocker
-  unlockGroups: []
+  unlockGroups:
+  - FlagRequirement: MovementTutorialQuestComplete
+    AchievementID: FirstStepsComplete
+  - FlagRequirement: CraftingTutorialComplete
+    AchievementID: ChopToItComplete
+  - FlagRequirement: ReturnHomeQuestComplete
+    AchievementID: TheWayHomeComplete
+  - FlagRequirement: TalkedToCallumAtTopOfElevator
+    AchievementID: TownTroublesComplete
+  - FlagRequirement: PlayerHasGottenRobot
+    AchievementID: ForgingAheadComplete
+  - FlagRequirement: TalkedToCorneliusAtHammersteadSkyEngineAfterFirstArtifact
+    AchievementID: TheFirstArtifactComplete
+  - FlagRequirement: TalkedToCorneliusAtHammersteadSkyEngineAfterSecondArtifact
+    AchievementID: TheSecondArtifactComplete
+  - FlagRequirement: ChickenRunComplete
+    AchievementID: ChickenRunComplete
+  - FlagRequirement: TalkedToCorneliusAtHammersteadSkyEngineAfterThirdArtifact
+    AchievementID: TheThirdArtifactComplete
+  - FlagRequirement: ObtainRailGrindBootsFromSponglefritz
+    AchievementID: AStickySituationComplete
+  - FlagRequirement: AscensionTrialComplete
+    AchievementID: TrialofAscensionComplete
+  - FlagRequirement: MACFinalRepair
+    AchievementID: RepairingMACAgainComplete
+  - FlagRequirement: UnknownManGavePaper
+    AchievementID: AnUrgentRequestComplete
+  - FlagRequirement: WindballWoesQuestComplete
+    AchievementID: WindballWoesComplete
+  - FlagRequirement: TalkedToLauraAfterMarketStall
+    AchievementID: BusinessScentsComplete
+  - FlagRequirement: AdolinTalkedAfterCatapultRepair
+    AchievementID: TheCatapultTravelNetworkComplete
+  - FlagRequirement: FinishedGarricksQuest
+    AchievementID: LookingOutfortheLookoutComplete
+  - FlagRequirement: BeatRoseatRockPaperScissors
+    AchievementID: RockPaperScissorsUnlock
+  - FlagRequirement: ReturnedHenryGiantCarrot
+    AchievementID: CollectingCarrotsComplete
+  - FlagRequirement: TalkedToLeviToFinishQuest
+    AchievementID: Sylvie'sSnowSculptureComplete
+  - FlagRequirement: SetGormakFlag4
+    AchievementID: GrumpyGormakUnlock
 --- !u!4 &1814982940
 Transform:
   m_ObjectHideFlags: 0
