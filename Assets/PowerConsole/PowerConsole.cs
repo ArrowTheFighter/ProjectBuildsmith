@@ -88,6 +88,11 @@ namespace CI.PowerConsole
         /// <param name="message">The message to log</param>
         public static void Log(LogLevel logLevel, string message)
         {
+            if(_controller == null)
+            {
+                Debug.LogWarning("PowerConsole _controller is not initalized;");
+                return;
+            }
             if (IsEnabled && logLevel >= LogLevel)
             {
                 _controller.Log(logLevel, message, false);

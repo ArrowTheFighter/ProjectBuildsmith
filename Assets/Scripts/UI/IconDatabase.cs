@@ -11,6 +11,7 @@ public class IconDatabase : ScriptableObject
         public string Playstation_Icon_Name;
         public string Xbox_Icon_Name;
         public string Switch_Icon_Name;
+        public string SteamDeck_Icon_Name;
     }
 
     public IconEntry[] icons;

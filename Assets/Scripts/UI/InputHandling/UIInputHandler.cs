@@ -57,6 +57,11 @@ public class UIInputHandler : MonoBehaviour
         }
     }
 
+    public void SetSelectedGameObject(GameObject gameObject)
+    {
+        EventSystem.current.SetSelectedGameObject(gameObject);
+    }
+
     public void ClosedMenu()
     {
         EventSystem.current.SetSelectedGameObject(null);

@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using System.Text.RegularExpressions;
 using UnityEngine.InputSystem;
+using Steamworks;
 
 public class UIIconHandler : MonoBehaviour
 {
@@ -93,7 +94,18 @@ public class UIIconHandler : MonoBehaviour
                     {
                         iconText = iconEntry.Playstation_Icon_Name;
                     }
-                    else if (lower.Contains("xbox") || lower.Contains("xinput"))
+                    else if (lower.Contains("xinput"))
+                    {
+                        if(SteamUtils.IsRunningOnSteamHardware() == ESteamHardwareType.k_ESteamHardwareTypeSteamDeck)
+                        {
+                            iconText = iconEntry.SteamDeck_Icon_Name;
+                        }
+                        else
+                        {
+                            iconText = iconEntry.Xbox_Icon_Name;
+                        }
+                    }
+                    else if (lower.Contains("xbox"))
                     {
                         iconText = iconEntry.Xbox_Icon_Name;
                     }
@@ -125,7 +137,7 @@ public class UIIconHandler : MonoBehaviour
         },
         RegexOptions.IgnoreCase
     );
-
+    
         return rawText;
     }
 }
