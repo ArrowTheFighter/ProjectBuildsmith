@@ -55548,6 +55548,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 554089218}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -95415,7 +95419,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &112798535
 RectTransform:
   m_ObjectHideFlags: 0
@@ -130514,19 +130518,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 301023452223250224, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 14.4947
+      value: 23.2
       objectReference: {fileID: 0}
     - target: {fileID: 301023452223250224, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 10.7591
+      value: 15.3058
       objectReference: {fileID: 0}
     - target: {fileID: 301023452223250224, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 6.2336
+      value: 3.4
       objectReference: {fileID: 0}
     - target: {fileID: 301023452223250224, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -8.6205
+      value: -8.3267
       objectReference: {fileID: 0}
     - target: {fileID: 366926692183467719, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -130586,19 +130590,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 769363044535352978, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 14.4947
+      value: 23.2
       objectReference: {fileID: 0}
     - target: {fileID: 769363044535352978, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 10.7591
+      value: 15.3058
       objectReference: {fileID: 0}
     - target: {fileID: 769363044535352978, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 6.2336
+      value: 3.4
       objectReference: {fileID: 0}
     - target: {fileID: 769363044535352978, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -8.6205
+      value: -8.3267
       objectReference: {fileID: 0}
     - target: {fileID: 783114496768174879, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -130794,11 +130798,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2261891684512806882, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 14.4947
+      value: 23.2
       objectReference: {fileID: 0}
     - target: {fileID: 2261891684512806882, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 10.7591
+      value: 15.3058
       objectReference: {fileID: 0}
     - target: {fileID: 2261891684512806882, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -130806,11 +130810,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2261891684512806882, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 6.2336
+      value: 3.4
       objectReference: {fileID: 0}
     - target: {fileID: 2261891684512806882, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -8.6205
+      value: -8.3267
       objectReference: {fileID: 0}
     - target: {fileID: 2300687820860235012, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_Name
@@ -130934,18 +130938,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_text
-      value: x99
+      value: <font-weight=500>x99
       objectReference: {fileID: 0}
     - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSize
-      value: 8.85
+      value: 12.6
       objectReference: {fileID: 0}
+    - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
     - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSizeMin
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7911930932754750906, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
+    - target: {fileID: 4298450511745634560, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_HorizontalAlignment
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4340396418985013376, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
@@ -131018,19 +131034,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_text
-      value: x99
+      value: <font-weight=500>x99
       objectReference: {fileID: 0}
     - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSize
-      value: 8.85
+      value: 12.6
       objectReference: {fileID: 0}
+    - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
     - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSizeMin
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7911930932754750906, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
+    - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_HorizontalAlignment
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4862886150128450074, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4981698413442413851, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_Name
@@ -131618,18 +131650,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_text
-      value: x99
+      value: <font-weight=500>x99
       objectReference: {fileID: 0}
     - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSize
-      value: 8.85
+      value: 12.6
       objectReference: {fileID: 0}
+    - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
     - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSizeMin
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7911930932754750906, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
+    - target: {fileID: 7237103802475432609, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_HorizontalAlignment
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7349232141617607476, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
@@ -131698,19 +131742,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7614860317344690060, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 14.4947
+      value: 23.2
       objectReference: {fileID: 0}
     - target: {fileID: 7614860317344690060, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 10.7591
+      value: 15.3058
       objectReference: {fileID: 0}
     - target: {fileID: 7614860317344690060, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 6.2336
+      value: 3.4
       objectReference: {fileID: 0}
     - target: {fileID: 7614860317344690060, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -8.6205
+      value: -8.3267
       objectReference: {fileID: 0}
     - target: {fileID: 7730031224098292899, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_IsActive
@@ -131742,18 +131786,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_text
-      value: x99
+      value: <font-weight=500>x99
       objectReference: {fileID: 0}
     - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSize
-      value: 8.85
+      value: 12.6
       objectReference: {fileID: 0}
+    - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
     - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
       propertyPath: m_fontSizeMin
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7911930932754750906, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
+    - target: {fileID: 7997703279948735410, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
+      propertyPath: m_HorizontalAlignment
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8084688888901595859, guid: 12b2377a6d5b42b419117ed669dee35b, type: 3}
@@ -170033,6 +170089,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1719335188}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -197478,6 +197538,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 857583242}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -335787,6 +335851,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1719335188}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -350825,6 +350893,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1719335188}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -443319,6 +443391,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 857583242}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -592822,6 +592898,7 @@ MonoBehaviour:
   KeyboardIcons: {fileID: 11400000, guid: 0ce80282211d04644a31c79590fc980a, type: 2}
   PS4Icons: {fileID: 11400000, guid: a6c096d6e8facdf4e90fd955a05b5591, type: 2}
   CurrentControlDevice: Keyboard
+  OverrideDevice: 
 --- !u!1001 &669554765
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -710977,6 +711054,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1719335188}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -942589,7 +942670,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3041198372674631603, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 38.71
+      value: 50.9231
       objectReference: {fileID: 0}
     - target: {fileID: 3041198372674631603, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_LocalPosition.x
@@ -942677,11 +942758,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6770581469923618098, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 25.525
+      value: 40.5564
       objectReference: {fileID: 0}
     - target: {fileID: 6770581469923618098, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 21.9816
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770581469923618098, guid: 43079fea57209864a920af7c73ace078, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6778312483008121735, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_text
@@ -942689,11 +942774,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6778312483008121735, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_fontSize
-      value: 21.05
+      value: 25.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6778312483008121735, guid: 43079fea57209864a920af7c73ace078, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 512
       objectReference: {fileID: 0}
     - target: {fileID: 7579954080623566771, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_Name
       value: RecipeOption
+      objectReference: {fileID: 0}
+    - target: {fileID: 7782923144186010551, guid: 43079fea57209864a920af7c73ace078, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -91.309944
       objectReference: {fileID: 0}
     - target: {fileID: 7938737013344143454, guid: 43079fea57209864a920af7c73ace078, type: 3}
       propertyPath: m_SizeDelta.x
@@ -951290,6 +951383,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 857583242}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1064579,6 +1064676,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1985735691}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1093085,6 +1093186,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1719335188}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1460321,6 +1460426,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 857583242}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1536676,7 +1536785,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 149188014044986902, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 251095649415509468, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_Name
@@ -1536737,6 +1536846,10 @@ PrefabInstance:
     - target: {fileID: 494024613192975935, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 546827357882336307, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
       objectReference: {fileID: 0}
     - target: {fileID: 574476076856121315, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: returnToInventoryOnInvetoryClosed
@@ -1536876,7 +1536989,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1046673083160458018, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -115.804
+      value: -85.654
       objectReference: {fileID: 0}
     - target: {fileID: 1175717475341751957, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.x
@@ -1536906,6 +1537019,10 @@ PrefabInstance:
       propertyPath: globalEffects.Array.data[0].onEffectCompleted.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1164697145}
+    - target: {fileID: 1251930246552798073, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 1322603377978952698, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_SizeDelta.x
       value: 282.2512
@@ -1537122,6 +1537239,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1906294663271956469, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 1928745298598002794, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1537132,11 +1537253,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1928745298598002794, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 1060.3074
       objectReference: {fileID: 0}
     - target: {fileID: 1928745298598002794, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -540
       objectReference: {fileID: 0}
     - target: {fileID: 2020167827753333165, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1537153,6 +1537274,10 @@ PrefabInstance:
     - target: {fileID: 2020167827753333165, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2220774589683035929, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 224.8125
       objectReference: {fileID: 0}
     - target: {fileID: 2220774589683035929, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -1537160,7 +1537285,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2220774589683035929, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 2.7103
+      value: 0.3272
       objectReference: {fileID: 0}
     - target: {fileID: 2230642076863077543, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1537184,10 +1537309,11 @@ PrefabInstance:
       objectReference: {fileID: 1183206249}
     - target: {fileID: 2317427753564460516, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_text
-      value: 'Test <sprite name="Icon_Playstation4_Dpad_Down"> Test
+      value: 'Test <icon=Action_Jump> <icon=Action_Move> <icon=Action_Dive> <icon=Action_NextHotbar>
+        <icon=Action_PreviousHotbar> <icon=Action_Attack> <icon=Action_Inventory>
+        <icon=Action_Interact> Test
 
-        New
-        Line Test'
+        New Line Test'
       objectReference: {fileID: 0}
     - target: {fileID: 2317427753564460516, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_spriteAsset
@@ -1537269,6 +1537395,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1229064920}
+    - target: {fileID: 3243718677888619214, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 3288756554076591664, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1537323,7 +1537453,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3434916919138572752, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 85.654
       objectReference: {fileID: 0}
     - target: {fileID: 3434916919138572752, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1537494,9 +1537624,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4269385164860091864, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269385164860091864, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_spriteAsset
       value: 
       objectReference: {fileID: 11400000, guid: a4478e505d3cd5f458113a801c790abe, type: 2}
+    - target: {fileID: 4269385164860091864, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 4285900521114565704, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1537716,6 +1537854,30 @@ PrefabInstance:
     - target: {fileID: 4991747631595941544, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -303.5793
+      objectReference: {fileID: 0}
+    - target: {fileID: 5074172489373818987, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
+    - target: {fileID: 5074172489373818987, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5074172489373818987, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5074172489373818987, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5074172489373818987, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7911930932754750906, guid: 5685766eb6feb0c47bee6c4c6f1d0c29, type: 2}
+    - target: {fileID: 5074172489373818987, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5229052983487573634, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1538007,6 +1538169,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6673461229608351368, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995850659758501673, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7164521010320394803, guid: a76b637f811e8354480372658b818abe, type: 3}
@@ -1538325,6 +1538491,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8183616750784673730, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 8259369596972940916, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1
@@ -1538380,6 +1538550,10 @@ PrefabInstance:
     - target: {fileID: 8852266239471469943, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_Alpha
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8873891866799664936, guid: a76b637f811e8354480372658b818abe, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
       objectReference: {fileID: 0}
     - target: {fileID: 8952249457169265695, guid: a76b637f811e8354480372658b818abe, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -1555884,6 +1556058,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 857583242}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1593052,6 +1593230,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1719335188}
     m_Modifications:
+    - target: {fileID: 988583297706865407, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
+      propertyPath: m_fontSize
+      value: 30.72
+      objectReference: {fileID: 0}
     - target: {fileID: 5716331000620073892, guid: 904d666281fa19a40b56ee1c7e8b4685, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

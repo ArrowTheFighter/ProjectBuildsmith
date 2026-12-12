@@ -4,6 +4,8 @@ using UnityEngine;
 using System.Text.RegularExpressions;
 using UnityEngine.InputSystem;
 using Steamworks;
+using Unity.VisualScripting;
+using EasyTextEffects.Editor.MyBoxCopy.Extensions;
 
 public class UIIconHandler : MonoBehaviour
 {
@@ -15,6 +17,7 @@ public class UIIconHandler : MonoBehaviour
     public Action InputDeviceChanged;
     public string CurrentControlDevice = "Keyboard";
     string currentControlScheme = "Keyboard&Mouse";
+    public string OverrideDevice;
 
    
 
@@ -88,14 +91,26 @@ public class UIIconHandler : MonoBehaviour
 
                     string lower = CurrentControlDevice.ToLower();
 
+                    if(!OverrideDevice.IsNullOrEmpty() )
+                    {
+                        Debug.Log("override device was not null");
+                        lower = OverrideDevice.ToLower();
+                    }
+                    
+
                     //print($" current control deveice: {CurrentControlDevice}");
 
                     if (lower.Contains("playstation") || lower.Contains("dualshock") || lower.Contains("duelsense"))
                     {
                         iconText = iconEntry.Playstation_Icon_Name;
                     }
+                    else if (lower.Contains("steamdeck"))
+                    {
+                        iconText = iconEntry.SteamDeck_Icon_Name;
+                    }
                     else if (lower.Contains("xinput"))
                     {
+                        
                         if(SteamUtils.IsRunningOnSteamHardware() == ESteamHardwareType.k_ESteamHardwareTypeSteamDeck)
                         {
                             iconText = iconEntry.SteamDeck_Icon_Name;
