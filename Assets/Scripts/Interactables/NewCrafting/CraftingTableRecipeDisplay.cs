@@ -47,11 +47,13 @@ public class CraftingTableRecipeDisplay : MonoBehaviour
         {
             if (recipeData.recipe_items[i] == "") continue;
             ItemData itemData = ScriptRefrenceSingleton.instance.gameplayUtils.GetItemDataByID(recipeData.recipe_items[i]);
-            GameObject imageObj = slots[i].transform.GetChild(1).GetComponentInChildren<Image>().gameObject;
+            //GameObject imageObj = slots[i].transform.GetChild(1).GetComponentInChildren<Image>().gameObject;
+            GameObject imageObj = slots[i].slotAmountText.transform.parent.gameObject;
             GameObject spawnedObj = Instantiate(imageObj, imageObj.transform.parent);
             spawnedObj.GetComponent<Image>().sprite = itemData.item_ui_image;
             spawnedObj.GetComponent<Image>().color = new Color(1, 1, 1, 0.3f);
             spawnedObj.GetComponentInChildren<TextMeshProUGUI>().text = "";
+            spawnedObj.transform.SetSiblingIndex(3);
 
             SpawnedObjs.Add(spawnedObj);
         }

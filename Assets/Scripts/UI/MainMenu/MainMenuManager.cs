@@ -55,7 +55,10 @@ public class MainMenuManager : MonoBehaviour
     {
         yield return null;
         ScriptRefrenceSingleton.instance.gameplayUtils.OpenMenu();
-        ScriptRefrenceSingleton.instance.uIInputHandler.SetSelectedGameObject(PlayButton);
+        if (ScriptRefrenceSingleton.instance.uIInputHandler.currentScheme == "Gamepad")
+        {
+            ScriptRefrenceSingleton.instance.uIInputHandler.SetSelectedGameObject(PlayButton);
+        }
     }
 
     public void SetGameToPlaying()
