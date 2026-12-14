@@ -1,3 +1,4 @@
+using Steamworks;
 using UnityEngine;
 
 
@@ -12,5 +13,10 @@ public class AchievementManagerLoader : MonoBehaviour
         DontDestroyOnLoad(AchievementManagerInstance);
 
         DontDestroyOnLoad(gameObject);
+    }
+
+    void OnApplicationQuit()
+    {
+        SteamAPI.Shutdown();
     }
 }
